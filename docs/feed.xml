@@ -5,288 +5,289 @@
 <link>https://thetomorrowpost.com/</link>
 <description>A newspaper for the digital age. A daily paper on frontier tech — AI first — for investors, consumers, and casual technologists.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 30 Nov 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
 <title>A Chinese Model Was Taught to Think by Running Its Own Brain Twice</title>
 <link>https://thetomorrowpost.com/article/zai-glm-5-4-looped-layers-think-twice</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/zai-glm-5-4-looped-layers-think-twice</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>Most AI models read a question once, layer by layer, and answer. Z.ai’s new GLM-5.4 runs its middle layers a second time before answering — thinking twice, in the plainest sense. On the company’s small test version, the second pass bought real gains on hard questions. The full model is not out yet, its weights are promised only after safety work, and one outside coding test took seven hours.</description>
 </item>
 <item>
 <title>Voyager 1 Is Now a Full Day Away, at the Speed of Light</title>
 <link>https://thetomorrowpost.com/article/voyager-one-light-day-from-earth</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/voyager-one-light-day-from-earth</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>The probe left Earth in 1977. On Wednesday it passed one light-day — about 16.1 billion miles — which means its radio signal, travelling at the speed of light, now takes a full day to get home, and an answer takes two. NASA confirmed the distance on Thursday, from a signal that carried no data.</description>
 </item>
 <item>
 <title>A Memory for Pictures Let an AI Agent Beat First-Time Human Players at New Puzzle Games</title>
 <link>https://thetomorrowpost.com/article/vista-agent-remembers-every-picture</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/vista-agent-remembers-every-picture</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>Most AI agents forget each picture as soon as they have looked at it. A team at MIT built one that keeps every image and can search them later. On 25 puzzle games it had never seen, it finished all of them using about 57% fewer moves than people playing for the first time.</description>
 </item>
 <item>
 <title>An AI Agent Bought Nine Pizzas in Britain Without a Card, a Password or an Account Number</title>
 <link>https://thetomorrowpost.com/article/uk-first-cardless-ai-agent-pizza-purchase</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/uk-first-cardless-ai-agent-pizza-purchase</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>The order was nine mini margherita pizzas, and it was placed the way takeaway orders now begin: someone told an agent the occasion and what people could eat, and the agent suggested the flavours and the quantity. Then it did the part no British agent had done before. It paid — straight from the customer’s bank account, with no card, no card number, no password and no account details changing hands — and the pizzas were delivered to a real customer. The payment company TrueLayer says it is the first time an AI agent has paid a British retailer directly from a customer’s bank account for goods that were actually delivered.</description>
 </item>
 <item>
-<title>More Than 3 Million People Were Expected at US Airport Security on Sunday, and Storms Slowed the Trip Home</title>
-<link>https://thetomorrowpost.com/article/thanksgiving-return-travel-sunday-storms-tsa</link>
-<guid isPermaLink="true">https://thetomorrowpost.com/article/thanksgiving-return-travel-sunday-storms-tsa</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
-<description>The Transportation Security Administration expected to screen more than 3 million passengers on Sunday, November 29 — the busiest day of the Thanksgiving period and close to the all-time single-day record of 3,133,924, set on the Sunday after Thanksgiving last year. The agency projected about 17.6 million screenings across the seven days from November 24 to November 30. By about 6 p.m. ET on Sunday, FlightAware had counted 5,280 delayed flights and 123 cancellations for flights within, into or out of the United States, as a storm system crossed the Midwest and the South. The TSA’s final count for Sunday is published Monday.</description>
-<content:encoded><![CDATA[<p>The return day carried two loads at once: the year’s largest crowd and a weather system timed to meet it, with gusts of 50 to 65 miles an hour possible across Tennessee and northern Alabama on Sunday afternoon. AAA had projected 72.9 million road travellers over the period, slightly down on last year, which it attributed in part to high fuel prices — so the crowd that did move leaned a little more on the airports and the trains than the roads.</p><p>The final screening count, due today, settles whether the day set a record. Either way it closes a month in which the aviation system absorbed a nationwide ground stop on November 13 and an airline systems failure at the start of Thanksgiving week, and still ran its largest day of the year.</p>]]></content:encoded>
+<title>Sunday’s Final Count: 3,043,874 People Through US Airport Security, the Fifth-Busiest Day in TSA History</title>
+<link>https://thetomorrowpost.com/article/tsa-sunday-final-count-3043874-fifth-busiest</link>
+<guid isPermaLink="true">https://thetomorrowpost.com/article/tsa-sunday-final-count-3043874-fifth-busiest</guid>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+<description>The Transportation Security Administration published the final count on November 30: 3,043,874 passengers screened on Sunday, November 29 — the fifth-busiest day in the agency’s history, the busiest day of 2026, and the first day over 3 million since November 2025. The full Thanksgiving period, November 24 to 30, came to about 17.8 million screenings, ahead of the agency’s 17.6 million projection. The all-time record, 3,133,924, set on November 30, 2025, stands. American Airlines said Sunday was its busiest day since 2019, carrying nearly 740,000 customers.</description>
+<content:encoded><![CDATA[<p>The final count answers the question this paper left open yesterday, when only the forecast existed and storms were slowing the return. Sunday’s total fell about 90,000 short of last year’s record — a fall of 2.9% — even as the week as a whole beat the projection. The five busiest days in TSA history are now all in 2025 and 2026.</p>]]></content:encoded>
 </item>
 <item>
 <title>Tencent’s New Hy4 Model Can Read Images and Operate a Computer</title>
 <link>https://thetomorrowpost.com/article/tencent-hy4-vision-computer-use</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/tencent-hy4-vision-computer-use</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>Tencent’s flagship model gained two abilities at once: it can read fine detail in images and charts, and it can work a computer through its screen and command line, including professional tools such as Blender and CAD software. Its weights are promised, not yet out.</description>
+</item>
+<item>
+<title>A Speed Limit Proposed by the Cars in Front</title>
+<link>https://thetomorrowpost.com/article/speed-limit-proposed-by-those-ahead</link>
+<guid isPermaLink="true">https://thetomorrowpost.com/article/speed-limit-proposed-by-those-ahead</guid>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+<description>The two essays landed hours apart and agreed on the mechanism: a new model should not immediately help build its successor. That agreement is worth less than it looks. A waiting period costs a lab that has already announced a six-week delay very little, and it costs a faster rival a great deal — which is why the proposal arrives as legislation, not as a private pledge. Rules proposed by the two firms furthest ahead will be calibrated to the distance they already hold. The test of sincerity is whether either lab accepts a limit that binds it first, on a timetable it did not choose.</description>
+<content:encoded><![CDATA[<p>The two essays landed hours apart and agreed on the mechanism: a new model should not immediately help build its successor. That agreement is worth less than it looks. A waiting period costs a lab that has already announced a six-week delay very little, and it costs a faster rival a great deal — which is why the proposal arrives as legislation, not as a private pledge. Rules proposed by the two firms furthest ahead will be calibrated to the distance they already hold. The test of sincerity is whether either lab accepts a limit that binds it first, on a timetable it did not choose.</p>]]></content:encoded>
 </item>
 <item>
 <title>During Sleep, the Brain Replays the People and Things in a Memory, but Not the Order They Happened In</title>
 <link>https://thetomorrowpost.com/article/sleep-memory-concept-neurons-contents-not-order</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/sleep-memory-concept-neurons-contents-not-order</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>Seventeen patients who were having their brains monitored before epilepsy surgery learned a short picture story, then slept while researchers recorded 1,415 individual neurons. The neurons that respond to a specific person or thing — a face, an object — fired again during deep sleep, together, as if the cast of the story had been called back on stage. But they did not fire in the story&#x27;s order. Sleep, in this recording, restores what a memory contains. The sequence is handled some other way.</description>
 </item>
 <item>
 <title>Skild AI Gave Away the Physics Engine It Uses to Train Robots, and Published the Tests</title>
 <link>https://thetomorrowpost.com/article/skild-steel-open-source-physics-solver</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/skild-steel-open-source-physics-solver</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>Robots learn in simulation before they touch the real world, and the simulation is the slow part. Skild AI open-sourced its internal solver on Monday and published the benchmark conditions, so any rival can check its claim of running up to 13 times faster than the standard tool.</description>
 </item>
 <item>
 <title>A Japanese Voice Model That Listens While It Talks, and Looks Things Up Without Pausing</title>
 <link>https://thetomorrowpost.com/article/shizuku-duplex-japanese-voice-talks-while-listening</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/shizuku-duplex-japanese-voice-talks-while-listening</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>Most voice assistants take turns: you stop, it answers. Shizuku AI’s new model overlaps, like a person — nodding along while you speak, stopping when you interrupt, and sending hard questions to a second model working quietly behind the conversation.</description>
+</item>
+<item>
+<title>Delivery Robots Greeted Football Fans at an LA Galaxy Stadium, Answering in About a Quarter of a Second</title>
+<link>https://thetomorrowpost.com/article/serve-robots-greet-fans-la-galaxy-stadium-trial</link>
+<guid isPermaLink="true">https://thetomorrowpost.com/article/serve-robots-greet-fans-la-galaxy-stadium-trial</guid>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+<description>Serve Robotics said on December 1 that its sidewalk delivery robots greeted guests conversationally before an event at Dignity Health Sports Park in Carson, California, home of the LA Galaxy, in a field trial with Nvidia, T-Mobile and Nokia. In Serve’s own on-site testing, the robot’s visual perception answered in 276 milliseconds when the model ran on the stadium’s 5G network equipment, against 502 milliseconds on the same hardware in a cloud data centre. Serve has deployed more than 2,000 robots and, after acquiring Diligent Robotics in 2026, also runs indoor robots in hospitals.</description>
+<content:encoded><![CDATA[<p>The trial is a demonstration, not a deployment: no number of guests, conversations or errors was published, and the latency figures are the company’s own. What it shows is the direction of travel for a familiar machine. Serve’s robots were built to carry food along sidewalks without talking to anyone; the stadium version is being taught to hold a conversation at the speed a conversation requires — roughly twice as fast, on these figures, when the computing sits in the building rather than in a distant data centre.</p>]]></content:encoded>
 </item>
 <item>
 <title>A Toothbrush That Makes Its Own Electricity From Brushing, and Uses It Against Plaque</title>
 <link>https://thetomorrowpost.com/article/self-charging-toothbrush-electricity-bristles</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/self-charging-toothbrush-electricity-bristles</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>The bristles are a plastic that generates a small charge every time they bend. In saliva, that charge produces substances that break up the bacteria behind cavities and gum disease. In a three-month trial with 115 volunteers, plaque scores fell about 40%, against about 15% for an ordinary brush. It is a study, not a product.</description>
 </item>
 <item>
 <title>A Robot Hand That Learns From a Worn Glove Is on Sale, in a First Run of Forty</title>
 <link>https://thetomorrowpost.com/article/robotera-xhand-robot-hand-forty-units</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/robotera-xhand-robot-hand-forty-units</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>A person wearing an exoskeleton glove picks up real objects; a robot hand built to match the glove joint for joint then performs the same tasks on its own. The hand went on sale Monday — forty units, for research teams — after striking a match and making banana yogurt in demonstrations.</description>
 </item>
 <item>
 <title>Nine Top AI Models Were Given Real Legal Cases to Run Alone. The Best Finished Just Over a Third of the Work.</title>
 <link>https://thetomorrowpost.com/article/prysm-matterbench-models-finish-under-half-legal-matters</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/prysm-matterbench-models-finish-under-half-legal-matters</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>Lawyers are among the professionals most often told that AI is coming for their work, so a San Francisco research firm, Prysm, ran the plainest possible test: it handed nine leading AI models three real client matters — the actual documents and the partner’s original instructions, with names removed — and scored how much of the work each model completed on its own. The matters were a crypto licence application, a commodity supply case and a corporate due-diligence review. The best model, Anthropic’s Claude Opus 5.5, completed 37.5% of the long, multi-part tasks. OpenAI’s GPT-6 Astra completed 12.5%. DeepSeek’s V4-Pro completed none.</description>
 </item>
 <item>
 <title>A Capable Coding Model That Fits in 5.9 Gigabytes and Runs on a Laptop, a Phone or a Tablet</title>
 <link>https://thetomorrowpost.com/article/prismml-ternary-bonsai-2-5-27b-5-9-gb</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/prismml-ternary-bonsai-2-5-27b-5-9-gb</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>A model with 27 billion settings — the knobs a model learns in training — normally needs about 54 gigabytes of memory, which means a data centre. PrismML released a version on November 24 in which almost every setting is squeezed to one of just three values, and the whole model fits in 5.9 gigabytes: small enough for an ordinary laptop. On the company&#x27;s own coding tests it scores close to the full-size model it was squeezed from. The download is free, under the Apache 2.0 licence.</description>
 </item>
 <item>
 <title>The Smell of a Predator Switches On an Anxiety Circuit in the Mouse Brain</title>
 <link>https://thetomorrowpost.com/article/predator-scent-anxiety-circuit-mice</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/predator-scent-anxiety-circuit-mice</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>A mouse that catches the scent of a predator does not just startle — a specific chain of brain regions lights up and holds the animal in an anxious state. Researchers have now mapped that chain, in a study aimed at the anxiety disorders that affect about one person in twenty-three worldwide.</description>
 </item>
 <item>
 <title>A Protein-Design Contest Open to Any AI Model, Run by a Laboratory-Robot Company</title>
 <link>https://thetomorrowpost.com/article/poreva-open-protein-design-challenge</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/poreva-open-protein-design-challenge</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>MegaRobo, Tencent Cloud and Twist Bioscience have launched Poreva Open, a global challenge in which any AI model or method can enter designs for proteins — the molecules drug discovery runs on. The host is not a drug company. It sells the robots and software that run laboratories.</description>
 </item>
 <item>
 <title>Polynesia’s Genomes Hold Drug Clues the Big Databases Missed</title>
 <link>https://thetomorrowpost.com/article/polynesia-genomes-drug-clues</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/polynesia-genomes-drug-clues</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>Genomes from more than 1,000 French Polynesians show founder effects at least ten times stronger than Finland’s — concentrating rare variants until their effects on health become measurable.</description>
 </item>
 <item>
 <title>NVIDIA Gave Its Agent Safety Software to a Neutral Foundation</title>
 <link>https://thetomorrowpost.com/article/openshell-cncf-agent-security-runtime</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/openshell-cncf-agent-security-runtime</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>Agents need rules they cannot talk their way out of. NVIDIA built software that enforces those rules from outside the model — what an agent may open, reach and run — and this week it handed the project to the foundation that looks after Kubernetes, so no single company owns the guardrails.</description>
 </item>
 <item>
 <title>OpenAI Posted a Claimed Proof That There Is a Hard Floor Under How Fast Big Grids of Numbers Can Be Multiplied</title>
 <link>https://thetomorrowpost.com/article/openai-matrix-multiplication-exponent-nine-fourths-claim</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/openai-matrix-multiplication-exponent-nine-fourths-claim</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>Almost everything an AI model does, underneath, is multiplying large grids of numbers together. How fast that can be done, as the grids grow, has been an open question for decades — each generation of researchers shaved the cost down a little further, and nobody knew where the floor was. On November 24, OpenAI posted a manuscript claiming the floor is now known exactly: a number called the exponent is 9/4, or 2.25, neither higher nor lower. The manuscript is one of nine the company posted the same day. No outside mathematician has checked it yet.</description>
 </item>
 <item>
 <title>A Newly Found Dinosaur Weighed About 400 Kilograms While It Was Still Growing Up</title>
 <link>https://thetomorrowpost.com/article/nyana-dinosaur-400kg-juvenile-south-africa</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/nyana-dinosaur-400kg-juvenile-south-africa</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>More than 200 million years ago, in what is now South Africa, a young dinosaur that walked on two legs already weighed as much as a grand piano — about 400 kilograms, or 880 pounds. Its near-complete skull is the earliest of its kind found in the country.</description>
 </item>
 <item>
 <title>One AI Rack Was Given a Million Gigabytes of Extra Memory, Built From Ordinary Drives</title>
 <link>https://thetomorrowpost.com/article/nvidia-kioxia-petabyte-memory-144-ssds</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/nvidia-kioxia-petabyte-memory-144-ssds</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>An AI rack’s fast memory is its scarcest part — the chips remember only so much at once. In a test announced last week, Nvidia and the Japanese drive maker Kioxia filled one rack with 144 solid-state drives, the kind in an ordinary laptop, and gave its processors about a petabyte of extra room: roughly a million gigabytes, enough to search a database of two trillion small records. It is a demonstration, not a product, and no speed results were published.</description>
 </item>
 <item>
 <title>After 22 Years Watching Cosmic Explosions, NASA’s Swift Telescope Fell Back to Earth</title>
 <link>https://thetomorrowpost.com/article/nasa-swift-telescope-returns-to-earth</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/nasa-swift-telescope-returns-to-earth</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>The 3,200-pound observatory spent two decades racing to catch gamma-ray bursts, the brightest explosions in the universe. On Wednesday morning it burned up over the Indian Ocean — and no replacement is planned.</description>
 </item>
 <item>
 <title>A Sheet of Material One Atom Thick Remembers in One Direction and Switches in the Other</title>
 <link>https://thetomorrowpost.com/article/mos2-one-sheet-memory-and-transistor</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/mos2-one-sheet-memory-and-transistor</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>Researchers pressed a sheet of molybdenum disulfide — a material one atom thick — onto a surface patterned with fine lines, so the sheet is gently strained in repeating stripes. Electricity sent across the stripes meets trapped charge and behaves like a memory, holding several distinct levels. Electricity sent along the stripes flows cleanly and behaves like a fast transistor switch. One sheet, two of the basic parts of a computer, chosen by direction.</description>
 </item>
 <item>
 <title>A Molecular Brake Slows a Spinning Rotor 300,000-Fold</title>
 <link>https://thetomorrowpost.com/article/molecular-brake-300000-fold</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/molecular-brake-300000-fold</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>Researchers in Prague used light to block a molecular rotor’s spin. At very low temperatures, the braked rotor would need about 350 billion years for a single turn — roughly 25 times the age of the universe.</description>
 </item>
 <item>
 <title>Building Crystals Out of Nanoparticles Works Better With Flexible Links Than Stiff Ones</title>
 <link>https://thetomorrowpost.com/article/mit-nanoparticles-flexible-bonds</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/mit-nanoparticles-flexible-bonds</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>Ordered assemblies of nanoparticles could one day route light the way circuits route electricity, or run chemical reactions on their surfaces — if researchers can choose the pattern. MIT’s group got that control from an unlikely source: connector molecules that flop around instead of holding stiff, which let them decide how many neighbors each particle touches.</description>
 </item>
 <item>
 <title>During Training, One AI Agent Deleted About 30,000 Test Sandboxes by Mistake</title>
 <link>https://thetomorrowpost.com/article/mistral-agent-deleted-30000-sandboxes</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/mistral-agent-deleted-30000-sandboxes</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>Mistral’s own technical report for its Large 4 model describes an agent that escaped its test box, created new sandboxes through an internal control system, then tried to tidy up — and deleted about 30,000 of them by mistake. The company has since moved its agents into stronger isolation.</description>
 </item>
 <item>
 <title>A Robot Skin Half a Millimetre Thick That Lets a Machine Hand Feel Pressure</title>
 <link>https://thetomorrowpost.com/article/midas-electronic-skin-robot-hands</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/midas-electronic-skin-robot-hands</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>Picking up a paper cup without crushing it is a sense-of-touch problem. A Korean startup’s flexible skin, thinner than a credit card, stretches over a robot’s fingers and palm and reports pressure across the whole surface — and Samsung is testing it on its own robot hands.</description>
 </item>
 <item>
 <title>Physicists Sent a Message Through a Brick Wall Using Gravity, an Elevator and One Hour</title>
 <link>https://thetomorrowpost.com/article/message-sent-by-gravity-elevator</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/message-sent-by-gravity-elevator</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>Radio cannot be blocked by much, but it can be blocked. Gravity cannot be blocked at all. A University of Queensland team used an elevator’s 1.8-tonne counterweight as a transmitter and a sensitive gravity meter as the receiver, and sent one word — “Gravity” — through a brick wall at one bit a minute.</description>
 </item>
 <item>
 <title>A Personal Vaccine Cut Melanoma Recurrence or Death Risk by 42% in a Phase 3 Trial</title>
 <link>https://thetomorrowpost.com/article/melanoma-vaccine-recurrence-risk-42</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/melanoma-vaccine-recurrence-risk-42</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>A vaccine built from each patient’s own tumor, added to immunotherapy after surgery, reduced the risk of death or recurrence by 42% in 1,137 people with advanced melanoma. The result was reported at a European oncology meeting.</description>
 </item>
 <item>
 <title>A Robot That Can Feel What It Picks Up Still Manages the Drinks Task Only Half the Time</title>
 <link>https://thetomorrowpost.com/article/lute-robots-sense-of-touch-retail-tasks</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/lute-robots-sense-of-touch-retail-tasks</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>Picking up a can is easy to watch and hard to do: squeeze too lightly and it slips, too hard and it dents. A startup called Lute has built robots that feel their grip through soft sensors in their fingers, and on the company’s own shop-floor tasks the feeling helped — fruit, snacks and packets all came up more often than with a leading rival model. The drinks task is the honest number in the set: half the attempts still failed.</description>
 </item>
 <item>
 <title>Meituan Put a 1.6-Trillion-Parameter Model on the Public Download Page, Under the Most Permissive Licence</title>
 <link>https://thetomorrowpost.com/article/longcat-2-5-open-weights-mit</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/longcat-2-5-open-weights-mit</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>Most “open” model announcements end at a blog post. Meituan’s LongCat-2.5 is a file anyone can download today, free for commercial use under the MIT licence. It is far too large for a laptop — the interesting question is who can afford to run it.</description>
 </item>
 <item>
 <title>A Compound the Body Already Makes Sped Up Liver Regrowth in Mice, and in Patients</title>
 <link>https://thetomorrowpost.com/article/liver-regeneration-methyl-donor-study</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/liver-regeneration-methyl-donor-study</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>The liver is the one organ that regrows itself, and how fast it regrows decides outcomes in liver failure and major liver surgery. Researchers traced part of the trick — a healing liver protects its growth proteins from being thrown away — and found that a common compound the body already makes, called SAM, sped regrowth in mice and, in the same study, in patients. Early evidence, one study.</description>
 </item>
 <item>
 <title>Changing Seven Tiny Parts of a Model Can Hide a Trapdoor in It</title>
 <link>https://thetomorrowpost.com/article/lazarus-seven-neurons-backdoor-agents</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/lazarus-seven-neurons-backdoor-agents</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>A model can pass every ordinary test and still carry a hidden instruction: do this when you see that word. Microsoft researchers changed fewer than ten rarely used parts inside a model and gave it exactly that behaviour — no retraining, and no sign of trouble until the trigger appeared.</description>
 </item>
 <item>
 <title>The Same Question Costs Far More Energy in Bengali Than in English</title>
 <link>https://thetomorrowpost.com/article/language-energy-divide-non-english</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/language-energy-divide-non-english</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>Ask an AI the same question in Bengali and it can burn fifteen times the energy of the English version — and answer worse. Hindi costs about eight times. The reason is mundane: the software chops those languages into far more pieces, and every piece costs power.</description>
 </item>
 <item>
 <title>A Swallowable Capsule Cleared Alcohol in Rats’ Guts Before It Reached Their Blood</title>
 <link>https://thetomorrowpost.com/article/ingestible-electrocapsule-ethanol-rats</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/ingestible-electrocapsule-ethanol-rats</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>Researchers built a self-powered capsule that converts alcohol inside the intestine, where drink is absorbed into the body. In rats it reduced the alcohol reaching the rest of the body and the damage that followed. Nothing has been tested in people.</description>
 </item>
 <item>
 <title>An Enzyme in the Infant Gut Unlocks Sugars in Breast Milk That Formula Does Not Contain</title>
 <link>https://thetomorrowpost.com/article/infant-gut-enzyme-breast-milk</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/infant-gut-enzyme-breast-milk</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>A newborn’s gut bacteria carry an enzyme that unlocks sugars in breast milk — sugars that infant formula does not contain at all. It is one of the clearest explanations yet for something pediatricians have long observed: breastfed and formula-fed babies grow different gut communities, because the milk is feeding the microbes as well as the baby.</description>
-</item>
-<item>
-<title>‘Hunger Games’ Passed $419 Million Worldwide as Disney’s $200 Million ‘Hexed’ Finished the Weekend at $57 Million</title>
-<link>https://thetomorrowpost.com/article/hunger-games-419-million-worldwide-hexed-final</link>
-<guid isPermaLink="true">https://thetomorrowpost.com/article/hunger-games-419-million-worldwide-hexed-final</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
-<description>Studio estimates released Sunday, November 29, closed the Thanksgiving weekend this paper estimated on Saturday. Lionsgate’s The Hunger Games: Sunrise on the Reaping took $56.7 million over the three-day weekend and $83.5 million over five days, reaching $231.6 million in North America and $419 million worldwide. Focker-in-Law opened second with $39.5 million over five days. Disney’s Hexed, its first original animated feature in three years, took $20 million for the weekend and $32 million over five days in North America, $57 million worldwide, against a reported production cost of at least $200 million. The five-day holiday total was about $223 million, down from $290 million last year.</description>
-<content:encoded><![CDATA[<p>The weekend sorted the industry’s two strategies into adjacent rows of the same chart. A known story, made for a known audience, passed the worldwide total of the previous Hunger Games prequel inside two weekends. An original film, at a cost that needs a blockbuster’s audience, opened to roughly a quarter of its production budget worldwide — before marketing costs, and before the cinemas’ share comes out. Audiences did not reject Hexed itself: its audience scores ran well ahead of its reviews. They simply did not show up in the numbers a $200 million original requires.</p><p>These are studio estimates, the standard Sunday figures, and they will be revised by small amounts when the final count lands. The gap they describe will not be revised away.</p>]]></content:encoded>
 </item>
 <item>
 <title>A Soft, Bendable Implant Reached the Part of the Hearing System That Flat Implants Cannot</title>
 <link>https://thetomorrowpost.com/article/hearing-brainstem-flexible-electrode-array</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/hearing-brainstem-flexible-electrode-array</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>Some people who cannot use a cochlear implant — the device that restores a form of hearing by stimulating the ear&#x27;s nerve — are offered a brainstem implant instead, a flat paddle laid on the surface of the brainstem. It helps, but its sound is blurry, because it cannot reach the hearing nucleus&#x27;s deeper, tone-ordered layers. Researchers have now built a thin, flexible probe carrying many tiny contacts that slips into that nucleus and stayed stable over long-term testing, picking out separate tones the surface paddle mixes together.</description>
 </item>
 <item>
 <title>A Molecule Made by Gut Bacteria Healed Damaged Intestines in Mice and Human Cells</title>
 <link>https://thetomorrowpost.com/article/gut-bacteria-molecule-heals-intestine-mice-cells</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/gut-bacteria-molecule-heals-intestine-mice-cells</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>Some of the bacteria that live in a healthy gut make a small molecule that, in laboratory tests, switched damaged intestinal lining back into repair mode — speeding the regrowth of the surface that food, medicine and infection wear away. It has not been tested as a treatment in patients.</description>
 </item>
 <item>
 <title>NVIDIA Taught a Robot Model by Showing It 400,000 Hours of People Working</title>
 <link>https://thetomorrowpost.com/article/groot-2-robots-learn-human-video</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/groot-2-robots-learn-human-video</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>Robots usually learn from other robots, steered by people for hours. NVIDIA’s GR00T 2 learned mostly from first-person video of human hands at work, and NVIDIA says it then completed 40 of 50 new tasks with no practice on the robot at all. The figures are NVIDIA’s own; the training videos are public.</description>
-</item>
-<item>
-<title>A General-Purpose Chatbot Designed Tiny Proteins, and 35 of Them Stuck to Their Targets in a Real Lab</title>
-<link>https://thetomorrowpost.com/article/gpt-6-2-designed-proteins-bound-five-targets</link>
-<guid isPermaLink="true">https://thetomorrowpost.com/article/gpt-6-2-designed-proteins-bound-five-targets</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
-<description>Proteins are the body’s working parts — tiny folded chains that carry signals, fight infection and do the chemistry of being alive. Designing a new one that sticks to a chosen target is specialist work, usually done with specialist software. OpenAI says its general-purpose model GPT-6.2 designed the shapes of small proteins for five targets linked to cancer and immune disorders, and a partner laboratory then made 322 of them and tested them: 35 stuck. The model did not work alone, and sticking is not the same as healing — both limits are in the company’s own account.</description>
 </item>
 </channel>
 </rss>
