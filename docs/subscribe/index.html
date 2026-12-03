@@ -78,7 +78,7 @@ footer .f-word{font-family:"Playfair Display",serif;font-weight:900;font-size:1.
 
 <p class="kicker">Subscribe</p>
 <h1>Tomorrow, in your inbox.</h1>
-<p class="lede">A concise, intelligent briefing on what matters next.</p>
+<p class="lede">The one AI story that matters today, what changed, and what to watch next.</p>
 <p>One edition every morning at 7:00 AM Eastern: the day's frontier developments — AI first — verified, sourced, and in plain language, with The Position, the paper's argument, and nothing that didn't earn its place.</p>
 <form class="sub-form" action="https://buttondown.com/api/emails/embed-subscribe/thetomorrowpost" method="post">
   <label for="bd-email-page">Email address</label>
@@ -90,7 +90,7 @@ footer .f-word{font-family:"Playfair Display",serif;font-weight:900;font-size:1.
 </form>
 <p class="reassure">Daily. Unsubscribe anytime.</p>
 <hr class="rule" />
-<p>New here? <a href="/">Read this morning's edition</a> first, or start with the latest Lead story: <a href="/article/broadcom-63-billion-lease-anthropic">Wall Street Will Buy Broadcom's Chips and Lease Them to Anthropic</a>.</p>
+<p>New here? <a href="/">Read this morning's edition</a> first, or start with today's Lead story: <a id="sample-lead" href="/article/amazon-100-million-lila-sciences-discovery-labs">Amazon wants better jet fuel and cooler servers. It's betting on a robot lab.</a></p>
 
 </main>
 <footer>
@@ -98,5 +98,25 @@ footer .f-word{font-family:"Playfair Display",serif;font-weight:900;font-size:1.
   <p>A newspaper for the digital age.<br />Corrections and tips: <a href="mailto:hello@thetomorrowpost.com">hello@thetomorrowpost.com</a><br />© 2026 The Tomorrow Post</p>
 </footer>
 </div>
+<script>
+// The sample Lead always points at the current issue: read the Lead off
+// the front page and rewrite this link to match. The link text in the
+// page above is the fallback if this fetch fails. (Dec 2, 2026: the
+// sample had sat on the October 27 lead for five weeks.)
+(function(){
+  var a = document.getElementById('sample-lead');
+  if (!a || !window.fetch) return;
+  fetch('/').then(function(r){ return r.text(); }).then(function(html){
+    var doc = new DOMParser().parseFromString(html, 'text/html');
+    var lead = doc.querySelector('#lead h2 a');
+    if (!lead) return;
+    var href = lead.getAttribute('href') || '';
+    if (href.charAt(0) === '#') href = href.slice(1);
+    if (href) a.setAttribute('href', href);
+    var t = (lead.textContent || '').trim();
+    if (t) a.textContent = t;
+  }).catch(function(){});
+})();
+</script>
 </body>
 </html>

@@ -406,6 +406,7 @@
   /* The Toolkit */
   .toolkit{border-top:1px solid var(--ink);margin-top:3.5rem;padding-top:1.75rem}
   .toolkit .t-stand{font-size:1.12rem;font-weight:300;color:var(--ink-soft);max-width:46em}
+  .toolkit .t-label{color:var(--accent);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.45rem}
   .tool{border-top:1px solid var(--rule);padding:1.25rem 0;margin-top:1.25rem;max-width:56em}
   .tool h4{font-family:"Playfair Display",serif;font-weight:700;font-size:1.45rem;line-height:1.18}
   .tool p{margin-top:.45rem;font-size:1.02rem;font-weight:300;color:var(--ink-soft);max-width:44em}
@@ -481,6 +482,8 @@
   .agenda li:first-child{border-top:none;padding-top:.2rem}
   .agenda .ag-date{flex:none;color:var(--accent);font-size:.66rem;white-space:nowrap;min-width:7.5em}
   .agenda li strong{font-weight:500;color:var(--ink)}
+  .agenda .ag-body{flex:1 1 auto;min-width:0}
+  .agenda .ag-q{display:block;font-style:italic;color:var(--grey);font-size:.94em;margin-top:.25rem}
   @media (max-width:560px){.agenda li{flex-direction:column;gap:.25rem}}
 
   /* Edition ending — the quiet full stop of today's paper */
@@ -536,6 +539,15 @@
   .record-end{margin-top:2.6rem;font-style:italic;font-weight:300;color:var(--ink-soft);font-size:1.05rem;max-width:44em}
   .record-end a{color:var(--accent);font-style:normal;font-family:"IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.12em;font-size:.66rem;white-space:nowrap;padding:.55rem .35rem;margin:-.55rem -.35rem;min-height:44px;display:inline-flex;align-items:center}
   .record-end a:hover{text-decoration:underline;text-underline-offset:4px}
+  /* The Record — leading threads (Dec 2, 2026): the three threads that
+     moved most recently, each with its latest "what changed" line. */
+  .rec-threads{margin-top:2rem;border-top:2px solid var(--ink);padding-top:1rem}
+  .rec-threads .rt-kicker{color:var(--accent);font-size:.64rem;letter-spacing:.14em;text-transform:uppercase}
+  .rec-thread{display:block;text-decoration:none;border-top:1px solid var(--rule);padding:1.05rem 0;max-width:56em}
+  .rec-thread .rt-when{color:var(--grey);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase}
+  .rec-thread h3{font-family:"Playfair Display",serif;font-weight:700;font-size:1.45rem;line-height:1.2;color:var(--ink);margin-top:.3rem}
+  .rec-thread .rt-what{margin-top:.35rem;font-size:1.05rem;font-weight:300;line-height:1.55;color:var(--ink-soft);max-width:46em}
+
   /* The Record — two views: Editions | Developing stories */
   .record-views{display:flex;gap:.4rem 2rem;margin-top:1.8rem;border-bottom:1px solid var(--ink);flex-wrap:wrap}
   .rec-view-btn{
@@ -637,6 +649,8 @@
   .topic-row-top{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem 1.4rem;flex-wrap:wrap}
   .topic-name{font-family:"Playfair Display",serif;font-weight:700;font-size:1.6rem;line-height:1.15;}
   .topic-row:hover .topic-name{color:var(--accent)}
+  .topics-qhead{color:var(--accent);font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;margin:1.8rem 0 .2rem}
+  .topics-qhead:first-child{margin-top:.4rem}
   .topic-count{font-family:"IBM Plex Mono",monospace;font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:var(--grey);white-space:nowrap}
   .topic-desc{margin-top:.4rem;font-size:1.05rem;font-weight:300;color:var(--ink-soft);max-width:44em}
   .list-story{display:block;text-decoration:none;border-top:1px solid var(--rule);padding:1.25rem 0;max-width:56em}
@@ -1025,10 +1039,16 @@
 /* Mobile navigation restructure (refinement brief S.7, Oct 28, 2026;
    mockup approved): at phone widths the bar carries Today,
    Topics and The Record; Saved, About and Search move into a flat
-   More panel. Desktop keeps the six-item bar. Copy link in the share
+   More panel. Since Dec 2, 2026 the same pattern holds at every width: Saved, About and Search live in the More panel, out of the main reading path. Copy link in the share
    panel per brief S.12 (supersedes the earlier no-copy-link rule). */
-.more-btn{display:none}
-.more-panel{display:none}
+nav.main-nav .nav-sec{display:none}
+nav.main-nav .more-btn{display:inline-flex;align-items:center;margin-left:auto;min-height:44px;background:none;border:none;cursor:pointer;font-family:"IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.1em;font-size:.62rem;color:var(--ink);padding:.4rem .1rem}
+nav.main-nav .more-btn .more-sign{color:var(--accent);margin-left:.3rem}
+.more-panel{display:block;border-bottom:1px solid var(--ink);padding:.15rem 0 .3rem}
+.more-panel[hidden]{display:none}
+.more-panel a,.more-panel .more-search{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:44px;background:none;border:none;border-top:1px solid var(--rule);font-family:"IBM Plex Mono",monospace;text-transform:uppercase;letter-spacing:.1em;font-size:.66rem;color:var(--ink);text-decoration:none;cursor:pointer;text-align:left;padding:.4rem .05rem}
+.more-panel a:first-child{border-top:none}
+.more-panel a .arr,.more-panel .more-search .arr{color:var(--accent)}
 .sub-fine{display:none}
 .foot-mission{grid-column:2;justify-self:end;font-style:italic;font-weight:300;font-size:1rem;color:var(--ink-soft);max-width:22rem;text-align:right}
 .foot-name{font-size:1.45rem}
@@ -1064,8 +1084,8 @@ footer .foot-links a[href^="mailto:"]{padding:0;margin:0}
 
 <header class="masthead wrap" id="masthead">
   <div class="edition-line">
-    <span class="vol">Vol. 1 — No. 030</span>
-    <span class="place">Tuesday, November 17, 2026 · New York</span>
+    <span class="vol" id="mast-vol">Vol. 1 — No. 045</span>
+    <span class="place" id="mast-place">Wednesday, December 2, 2026 · New York</span>
     <button class="theme-switch" id="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Switch to dark edition">
       <span class="ts-state" aria-hidden="true">Dark edition</span>
       <span class="ts-track" aria-hidden="true"><span class="ts-knob"></span></span>
@@ -1107,11 +1127,11 @@ footer .foot-links a[href^="mailto:"]{padding:0;margin:0}
     <p class="search-status mono" id="search-status" role="status" aria-live="polite"></p>
     <div class="search-results" id="search-results"></div>
   </div>
-  <!-- SUBSCRIBE — a compact strip directly under the nav, above the
-       wire. It lives in the masthead; CSS keys its visibility to the
-       front page, the only view it belongs to. -->
+  <!-- SUBSCRIBE — a compact strip directly under the nav. It lives in
+       the masthead; CSS keys its visibility to the front page, the
+       only view it belongs to. -->
   <section class="sub-strip" aria-label="The Tomorrow Post by email">
-    <p class="sub-strip-line">The stories shaping tomorrow. Thoughtfully selected, delivered each morning.</p>
+    <p class="sub-strip-line">The one AI story that matters today, what changed, and what to watch next.</p>
     <form class="subscribe-form" action="https://buttondown.com/api/emails/embed-subscribe/thetomorrowpost" method="post">
       <span class="field">
         <label class="subscribe-label" for="bd-email-strip">Email address</label>
@@ -1122,16 +1142,6 @@ footer .foot-links a[href^="mailto:"]{padding:0;margin:0}
     </form>
     <p class="sub-fine mono">Free · One thoughtful briefing each morning</p>
   </section>
-  <!-- ON X — THE WIRE: pre-rendered from TICKER_POSTS (same order, verbatim) so the
-       band is in the first paint and never shoves the page down; the script only
-       measures it and wires the hand scrolling, and hides the band if emptied.
-       The second set is the loop duplicate: aria-hidden, out of the tab order. -->
-  <div class="ticker" id="ticker">
-    <span class="ticker-label mono">On X — The Wire</span>
-    <div class="ticker-viewport" id="ticker-viewport" tabindex="0" aria-label="Latest posts on X, from the paper's wire">
-      <div class="ticker-track" id="ticker-track"></div>
-    </div>
-  </div>
 </header>
 
 <!-- ================= TODAY (FRONT PAGE) ================= -->
@@ -1141,8 +1151,8 @@ footer .foot-links a[href^="mailto:"]{padding:0;margin:0}
     <!-- THE LEAD -->
     <section class="lead" id="lead">
       <div class="kicker no-line">The Lead · Frontier</div>
-      <h2><a href="#/article/amazon-100-million-lila-sciences-discovery-labs">Amazon Will Spend Up to $100 Million on a Startup’s Laboratories to Find Materials for Its Own Data Centres, Planes and Chips</a></h2>
-      <p class="lede">Amazon will put up to $100 million into laboratories run by Lila Sciences, a startup that uses AI and robots to hunt for new materials. The shopping list is Amazon’s own: cooler data centres, cleaner jet fuel, better packaging and fewer flaws in quantum chips.</p>
+      <h2><a href="#/article/amazon-100-million-lila-sciences-discovery-labs">Amazon wants better jet fuel and cooler servers. It’s betting on a robot lab.</a></h2>
+      <p class="lede">The shopping list is Amazon’s own: cooler data centres, cleaner jet fuel, better packaging and fewer flaws in quantum chips. To work it, Amazon will put up to $100 million — a programme cap, not a sum already spent — into laboratories run by Lila Sciences, a startup that uses AI and robots to hunt for new materials.</p>
       <a class="read-link" href="#/article/amazon-100-million-lila-sciences-discovery-labs">Read the lead →</a>
       <div class="lead-meta">
         <p class="dateline mono"><span class="issue-no">No. 045</span> · Wednesday, December 2, 2026</p>
@@ -1154,11 +1164,9 @@ footer .foot-links a[href^="mailto:"]{padding:0;margin:0}
     <section class="brief" aria-label="Today in 30 seconds">
       <h3>Today in 30 Seconds</h3>
       <ul>
-<li><a href="#/article/amazon-100-million-lila-sciences-discovery-labs"><strong>A customer’s shopping list. </strong>Amazon offers up to $100 million for a startup’s AI laboratories, aimed at four of Amazon’s own problems.</a></li>
 <li><a href="#/article/slowdown-pact-antitrust-class-action-subscribers"><strong>The slowdown, sued. </strong>Four subscribers say the labs’ agreement to pace AI development was an illegal pact that shortchanged paying customers.</a></li>
 <li><a href="#/article/character-ai-auction-no-winner-on-docket"><strong>An auction with no filed result. </strong>Character.AI’s sale ran yesterday; as of this morning the docket names no winner.</a></li>
 <li><a href="#/article/cyber-monday-final-15-6-billion-adobe"><strong>$15.6 billion, final. </strong>Cyber Monday landed at the top of Adobe’s raised forecast, the first US online day over $15 billion.</a></li>
-<li><a href="#/radar/euclid-most-distant-quasar-360-million-suns"><strong>A black hole too big for its age. </strong>Astronomers found the most distant quasar yet, 360 million suns when the universe was young.</a></li>
 </ul>
     </section>
   </div>
@@ -1211,8 +1219,9 @@ footer .foot-links a[href^="mailto:"]{padding:0;margin:0}
   <!-- THE TOOLKIT -->
   <section class="toolkit" id="toolkit" aria-label="The Toolkit">
     <h3>The Toolkit</h3>
-    <p class="t-stand">Useful tools for the next generation of professionals — consumer and enterprise, tested by what they change about the workday, not by their launch posts.</p>
+    <p class="t-stand">Useful tools for the next generation of professionals — consumer and enterprise, judged by what they change about the workday, not by their launch posts. An item marked Tested means this paper ran the tool on a real task and states where it failed; anything else is marked a Preview.</p>
     <div class="tool">
+      <p class="t-label mono">Preview · Announced December 1 — not tested by this paper</p>
       <h4>Amazon’s Quick Docs, Sheets and Slides Write the First Draft From a Prompt</h4>
 <p>Most office documents start as a blank page. Amazon Web Services launched Quick Docs, Quick Sheets and Quick Slides on December 1: AI versions of the three standard office programs, inside its AWS Quick platform, where a written prompt produces a first draft — a document, a spreadsheet or a slide deck — that a person then edits. The tools are aimed at the same work Microsoft’s and Google’s office suites now do with their own AI assistants.</p><p>Every capability described here is Amazon’s account at launch; this paper has not used the tools, and pricing and availability by account type were still being set out at launch. The honest test is a task from your own week: give it the brief you gave a colleague, and count the edits before the draft is sendable.</p>
 </div>
@@ -1227,7 +1236,7 @@ footer .foot-links a[href^="mailto:"]{padding:0;margin:0}
     <div class="kicker">Off the Radar</div>
     <div id="otr-items">
 <a class="otr-item" href="#/radar/euclid-most-distant-quasar-360-million-suns">
-<div class="otr-label">Evidence · Astronomy</div>
+<div class="otr-label">Evidence · Astronomy · From the archive, November 24</div>
 <h3>Astronomers Found the Most Distant Quasar Ever Seen, and Its Black Hole Is Too Big for Its Age</h3>
 <p>A quasar is the bright core of a young galaxy, lit by a black hole feeding at its centre. Europe’s Euclid telescope found one shining from 630 million years after the Big Bang — the most distant ever seen — and its black hole already weighs about 360 million suns. Nothing in the standard account explains how it grew so fast, so young.</p>
 <div class="otr-more">The full treatment →</div>
@@ -1265,6 +1274,19 @@ footer .foot-links a[href^="mailto:"]{padding:0;margin:0}
 </div>
   </section>
 
+  <!-- TOMORROW'S AGENDA -->
+  <section class="agenda" id="agenda">
+    <h3>Tomorrow\'s Agenda · Signal to Watch</h3>
+    <ul>
+<li><span class="ag-date mono">Thursday, December 3</span><span class="ag-body">Jensen Huang testifies in public before the Senate Banking Committee.<span class="ag-q">The question it could answer: whether Washington’s chip-export policy tightens further, or starts to loosen.</span></span></li>
+<li><span class="ag-date mono">Friday, December 4</span><span class="ag-body">Deadline for Nvidia’s delayed quarterly report (Form 10-Q). The November jobs report lands at 8:30 a.m. ET.<span class="ag-q">The questions they could answer: whether the delayed filing was hiding anything, and whether the jobs market is cooling.</span></span></li>
+<li><span class="ag-date mono">Monday, December 7</span> The Character.AI sale hearing opens in Delaware (December 7–8). Public comments close on the Treasury’s proposed COINS Act outbound-investment rules.</li>
+<li><span class="ag-date mono">Tuesday, December 8</span> Nothing, the phone maker, is reported to launch its first AI-native device.</li>
+<li><span class="ag-date mono">Wednesday, December 9</span> The Federal Reserve announces its rate decision. Broadcom reports.</li>
+<li><span class="ag-date mono">Tuesday, December 15</span> The first staged lock-up release in Anthropic’s final prospectus: up to 303 million shares become eligible for sale.</li>
+</ul>
+  </section>
+
   <!-- EDITION ENDING -->
   <section class="edition-end" aria-label="End of today's edition">
     <svg class="mark" viewBox="0 0 64 34" aria-hidden="true">
@@ -1275,18 +1297,7 @@ footer .foot-links a[href^="mailto:"]{padding:0;margin:0}
     <p class="caught-sub mono">That's the whole of Issue No. 045 · Wednesday, December 2, 2026</p>
   </section>
 
-  <!-- TOMORROW'S AGENDA -->
-  <section class="agenda" id="agenda">
-    <h3>Tomorrow\'s Agenda · Signal to Watch</h3>
-    <ul>
-<li><span class="ag-date mono">Thursday, December 3</span> Jensen Huang testifies in public before the Senate Banking Committee.</li>
-<li><span class="ag-date mono">Friday, December 4</span> Deadline for Nvidia’s delayed quarterly report (Form 10-Q). The November jobs report lands at 8:30 a.m. ET.</li>
-<li><span class="ag-date mono">Monday, December 7</span> The Character.AI sale hearing opens in Delaware (December 7–8). Public comments close on the Treasury’s proposed COINS Act outbound-investment rules.</li>
-<li><span class="ag-date mono">Tuesday, December 8</span> Nothing, the phone maker, is reported to launch its first AI-native device.</li>
-<li><span class="ag-date mono">Wednesday, December 9</span> The Federal Reserve announces its rate decision. Broadcom reports.</li>
-<li><span class="ag-date mono">Tuesday, December 15</span> The first staged lock-up release in Anthropic’s final prospectus: up to 303 million shares become eligible for sale.</li>
-</ul>
-  </section>
+
 
   <!-- THE RECORD — three recent edition previews -->
   <section class="record-previews" id="record-previews-sec" aria-label="The Record — recent editions">
@@ -1295,6 +1306,18 @@ footer .foot-links a[href^="mailto:"]{padding:0;margin:0}
     <div id="record-previews"></div>
     <a class="read-link record-all" href="#/record">Browse the full archive →</a>
   </section>
+
+  <!-- ON X — THE WIRE (moved Dec 2, 2026): the wire closes the front page
+       instead of opening it — out of the main reading path. Same contract as
+       before: pre-rendered from TICKER_POSTS (same order, verbatim); the
+       script measures it, wires the hand scrolling, and hides the band if
+       emptied. The second set is the loop duplicate: aria-hidden. -->
+  <div class="ticker" id="ticker">
+    <span class="ticker-label mono">On X — The Wire</span>
+    <div class="ticker-viewport" id="ticker-viewport" tabindex="0" aria-label="Latest posts on X, from the paper's wire">
+      <div class="ticker-track" id="ticker-track"></div>
+    </div>
+  </div>
 
 </main>
 
@@ -1408,7 +1431,7 @@ footer .foot-links a[href^="mailto:"]{padding:0;margin:0}
 <!-- ================= TOPICS INDEX ================= -->
 <main id="view-topics" class="view wrap topics-view" hidden>
   <div class="kicker">Topics</div>
-  <p class="view-stand">Every story the Post has published, filed by desk and by subject. Pick a thread and read it whole.</p>
+  <p class="view-stand">Start with the question you are carrying — each one opens the stories that bear on it. The full file, by desk and subject, sits below.</p>
   <div id="topics-list"></div>
 </main>
 
@@ -1425,6 +1448,10 @@ footer .foot-links a[href^="mailto:"]{padding:0;margin:0}
 <main id="view-record" class="view wrap record" hidden>
   <div class="kicker">The Record</div>
   <p class="r-stand">Yesterday's paper doesn't disappear — it joins the record. Browse the editions day by day, or follow the stories still developing.</p>
+  <div class="rec-threads" id="rec-threads" hidden>
+    <p class="rt-kicker mono">Stories still moving</p>
+    <div id="rec-threads-list"></div>
+  </div>
   <div class="record-views" role="group" aria-label="The Record — choose a view">
     <button class="rec-view-btn" id="rec-view-editions" type="button" aria-pressed="true">Editions</button>
     <button class="rec-view-btn" id="rec-view-developing" type="button" aria-pressed="false">Developing stories</button>
@@ -1464,11 +1491,12 @@ footer .foot-links a[href^="mailto:"]{padding:0;margin:0}
 
   <section class="about-block" aria-label="How we work, briefly">
     <h3>How We Work, Briefly</h3>
-    <p>Every claim is sourced, and sources sit on the story page. Company claims are labeled as claims, figures carry their caveats, and unverified reports are marked as such. The paper is produced with AI tools and written under house bylines; the standards above apply to every line regardless. Corrections and tips: <a href="mailto:hello@thetomorrowpost.com">hello@thetomorrowpost.com</a>. The Tomorrow Post is a newspaper, not investment advice.</p>
+    <p>Every claim is sourced, and sources sit on the story page. Company claims are labeled as claims, figures carry their caveats, and unverified reports are marked as such. The paper is produced with AI tools. Stories are selected and checked by the paper’s editors against the standards above before anything is published. The bylines are desk bylines — house names for the paper’s desks, listed below — not individual reporters, and The Position is the paper’s own argument, so it is unsigned. Corrections and tips: <a href="mailto:hello@thetomorrowpost.com">hello@thetomorrowpost.com</a>. The Tomorrow Post is a newspaper, not investment advice.</p>
   </section>
 
   <section class="about-block" id="about-editors" aria-label="The editors">
     <h3>The Editors</h3>
+    <p>The paper’s four desks, writing under their house bylines.</p>
     <div id="editor-profiles"></div>
   </section>
 </main>
@@ -1485,7 +1513,7 @@ footer .foot-links a[href^="mailto:"]{padding:0;margin:0}
   <div class="subscribe-block" id="subscribe">
     <p class="kicker">By email</p>
     <h3 class="subscribe-title">Tomorrow, in your inbox.</h3>
-    <p class="subscribe-text">A concise, intelligent briefing on what matters next.</p>
+    <p class="subscribe-text">The one AI story that matters today, what changed, and what to watch next.</p>
     <form class="subscribe-form" action="https://buttondown.com/api/emails/embed-subscribe/thetomorrowpost" method="post">
       <span class="field">
         <label class="subscribe-label" for="bd-email">Email address</label>
@@ -1512,7 +1540,7 @@ footer .foot-links a[href^="mailto:"]{padding:0;margin:0}
     </div>
   </div>
   <p class="foot-tag">A newspaper for the digital age.</p>
-  <p class="foot-fine">Vol. 1 — No. 030 · Published by The Tomorrow Post</p>
+  <p class="foot-fine" id="foot-vol">Vol. 1 — No. 045 · Published by The Tomorrow Post</p>
   <p class="foot-fine">The Tomorrow Post is a newspaper, not investment advice.</p>
   <p class="foot-fine">Corrections &amp; questions: <a href="mailto:hello@thetomorrowpost.com">hello@thetomorrowpost.com</a></p>
   <p class="foot-fine">© 2026 The Tomorrow Post · New York</p>
@@ -3156,7 +3184,7 @@ footer .foot-links a[href^="mailto:"]{padding:0;margin:0}
     /* ---------- Issue No. 045 — Wednesday, December 2, 2026 (front page) ---------- */
     lead045: {
       kicker: 'The Lead · Frontier',
-      title: 'Amazon Will Spend Up to $100 Million on a Startup\u2019s Laboratories to Find Materials for Its Own Data Centres, Planes and Chips',
+      title: 'Amazon wants better jet fuel and cooler servers. It\u2019s betting on a robot lab.',
       standfirst: 'Amazon said on Tuesday, December 1, that it will invest up to $100 million in AI and robotics laboratories operated by Lila Sciences, a startup that runs automated laboratories to discover new materials, under a new programme called Amazon Discovery Labs. Executives from both companies told Reuters the programme will start with four problems drawn from Amazon\u2019s own operations: materials that cool data centres with less energy, lower-carbon fuels for aviation and heavy transport, heat-sealable coatings for packaging, and the tiny material flaws that cause errors in quantum computers. The figure is a ceiling \u2014 \u201cup to\u201d $100 million \u2014 not a sum already spent.',
       body: '<p>The structure is the news. Amazon is not acquiring Lila Sciences and is not building these laboratories itself; it is paying for capacity in a startup\u2019s labs, aimed at a list of problems the customer wrote. Andy Perkins, who leads Amazon Web Services\u2019 work with frontier AI startups, presented the programme as a way to speed up Amazon\u2019s search for materials in those four areas. Lila Sciences\u2019 side of the work is its automated laboratory model: AI systems propose candidate materials and robotic labs test them, in a loop intended to run far more experiments than bench scientists alone.</p><p>Each of the four problems is a cost Amazon already carries. Cooling is a large share of a data centre\u2019s power bill. Aviation and heavy transport are among the hardest fuel costs to cut. Packaging coatings decide whether a parcel survives shipping without plastic-heavy materials. Defects in quantum hardware are one reason quantum computers still make frequent errors. A material that improves any one of them is worth money to Amazon first, whether or not it ever becomes a product for anyone else.</p><p>What is not yet public is the programme\u2019s terms: how much of the $100 million is committed now, what rights Amazon holds in materials the labs discover, and whether Lila can sell the same discoveries to Amazon\u2019s competitors. Those terms, when they surface, decide whether this is a research partnership or an early purchase of a supply line.</p>',
       biggerPicture: 'The frontier\u2019s constraint has moved from models to materials: power, cooling, fuels and chips. Amazon\u2019s answer is to rent a discovery engine pointed at its own bill. If the labs produce, the advantage compounds quietly inside costs no competitor can see.'
@@ -6236,22 +6264,22 @@ footer .foot-links a[href^="mailto:"]{padding:0;margin:0}
 
   /* ---------- Topics ---------- */
   var TOPICS = {
-    frontier:    { name: 'Frontier', desc: 'The frontier labs and the models they ship — capability, pricing, and what it all costs.' },
-    markets:     { name: 'Markets', desc: 'The tape: what public markets make of the frontier, day by day.' },
-    capital:     { name: 'Capital', desc: 'Rounds, funds, filings, mergers and credit — the money moving behind the technology.' },
-    build:       { name: 'The Build', desc: 'Startups and builders putting the new tools to work.' },
-    gear:        { name: 'Gear', desc: 'Devices and hardware, judged by what they change about the day.' },
-    macro:       { name: 'Macro', desc: 'Rates, factories, trade and policy — the economy underneath the technology story.' },
-    technologist:{ name: 'Technologist', desc: 'The builders and lab chiefs, talking out loud.' },
-    pop:         { name: 'Pop', desc: 'Where the technology meets the culture.' },
-    openai:      { name: 'OpenAI', desc: 'The lab, its models, its money — and its road to the public markets.' },
-    anthropic:   { name: 'Anthropic', desc: 'Claude, the prospectus, and the safety lab going public.' },
-    deepseek:    { name: 'DeepSeek', desc: 'China’s open-model lab, and the capital routing around the borders drawn against it.' },
-    spacex:      { name: 'SpaceX', desc: 'Launch, Starlink, the balance sheet — and the carrier question.' },
-    apple:       { name: 'Apple', desc: 'The Duo and the foldable era.' },
-    agents:      { name: 'Agents', desc: 'Software that monitors, decides and acts before it is asked.' },
-    energy:      { name: 'Energy & Compute', desc: 'Power, grids and interconnection queues — the physical bill for AI.' },
-    security:    { name: 'Security', desc: 'Offense, defense, and the tollbooth between them.' }
+    frontier:    { name: 'Frontier', q: 'What can the newest models actually do — and what still breaks?', desc: 'The frontier labs and the models they ship — capability, pricing, and what it all costs.' },
+    markets:     { name: 'Markets', q: 'What is the market paying for the frontier, and what is it refusing to pay for?', desc: 'The tape: what public markets make of the frontier, day by day.' },
+    capital:     { name: 'Capital', q: 'Who pays for the AI buildout?', desc: 'Rounds, funds, filings, mergers and credit — the money moving behind the technology.' },
+    build:       { name: 'The Build', q: 'What are builders actually shipping with these tools?', desc: 'Startups and builders putting the new tools to work.' },
+    gear:        { name: 'Gear', q: 'Which new devices change the day, and which are shelf ornaments?', desc: 'Devices and hardware, judged by what they change about the day.' },
+    macro:       { name: 'Macro', q: 'Does the buildout bend the wider economy — rates, factories, trade?', desc: 'Rates, factories, trade and policy — the economy underneath the technology story.' },
+    technologist:{ name: 'Technologist', q: 'What are the people building it saying, in their own words?', desc: 'The builders and lab chiefs, talking out loud.' },
+    pop:         { name: 'Pop', q: 'Where does the technology leak into ordinary life?', desc: 'Where the technology meets the culture.' },
+    openai:      { name: 'OpenAI', q: 'Can OpenAI\u2019s price survive contact with the public markets?', desc: 'The lab, its models, its money — and its road to the public markets.' },
+    anthropic:   { name: 'Anthropic', q: 'What is a safety lab worth as a public company?', desc: 'Claude, the prospectus, and the safety lab going public.' },
+    deepseek:    { name: 'DeepSeek', q: 'How far can China\u2019s open models go inside borders drawn against them?', desc: 'China’s open-model lab, and the capital routing around the borders drawn against it.' },
+    spacex:      { name: 'SpaceX', q: 'Is SpaceX a rocket company, a network, or a bank?', desc: 'Launch, Starlink, the balance sheet — and the carrier question.' },
+    apple:       { name: 'Apple', q: 'What does Apple sell when the phone folds?', desc: 'The Duo and the foldable era.' },
+    agents:      { name: 'Agents', q: 'What happens when software acts without being asked?', desc: 'Software that monitors, decides and acts before it is asked.' },
+    energy:      { name: 'Energy & Compute', q: 'Where does the power come from, and who signs the connection?', desc: 'Power, grids and interconnection queues — the physical bill for AI.' },
+    security:    { name: 'Security', q: 'Who is attacking the machines, and who is selling the defence?', desc: 'Offense, defense, and the tollbooth between them.' }
   };
   var TOPIC_ORDER = ['frontier','markets','capital','build','gear','macro','technologist','pop','openai','anthropic','deepseek','spacex','apple','agents','energy','security'];
 
@@ -6264,7 +6292,7 @@ footer .foot-links a[href^="mailto:"]{padding:0;margin:0}
      exist. "Independently replicated" is used only when verified.
      ================================================================ */
       var OFF_THE_RADAR = [
-{ slug: 'euclid-most-distant-quasar-360-million-suns', label: 'Astronomy', issue: 45, headline: 'Astronomers Found the Most Distant Quasar Ever Seen, and Its Black Hole Is Too Big for Its Age',
+{ slug: 'euclid-most-distant-quasar-360-million-suns', label: 'Astronomy · From the archive, November 24', issue: 45, headline: 'Astronomers Found the Most Distant Quasar Ever Seen, and Its Black Hole Is Too Big for Its Age',
       issueLabel: 'Issue No. 045', dateLabel: 'Wednesday, December 2, 2026', summary: 'A quasar is the bright core of a young galaxy, lit by a black hole feeding at its centre. Europe\u2019s Euclid telescope found one shining from 630 million years after the Big Bang \u2014 the most distant ever seen \u2014 and its black hole already weighs about 360 million suns. Nothing in the standard account explains how it grew so fast, so young.',
       what: 'A German-led team using data from the European Space Agency\u2019s Euclid space telescope identified the quasar, nicknamed Dun Aonghasa after an Irish stone fort, in a study published in Astronomy & Astrophysics and reported December 1. The Hubble and James Webb telescopes confirmed the find. The light left when the universe was less than 5% of its current age, and the object sits about 40 million years further back than the previous record holder.', why: 'Black holes are supposed to grow by feeding and merging over long stretches of time. One weighing 360 million suns, in place within 630 million years of the beginning, either started far larger than models assume or fed far faster. Either answer rewrites the opening chapter of how galaxies formed \u2014 and Euclid was built to study dark matter and dark energy, so the record is a by-product of a survey designed for something else.', evidence: 'Astronomy & Astrophysics, via reporting of December 1, 2026: the Euclid identification, the Hubble and Webb confirmations, the 630-million-year age and the roughly 360-million-sun mass, all as reported by the study team led by Julien Wolf of the European Southern Observatory.',
       uncertain: 'The mass is an estimate from the light, not a weighing, and how such an object grew is, in the team\u2019s own account, unknown. The record will also likely fall: Euclid\u2019s survey is still producing candidates further back.' },
@@ -7008,7 +7036,7 @@ footer .foot-links a[href^="mailto:"]{padding:0;margin:0}
       stories: [
         {
           key: 'lead045', sec: '<b>The Lead · Frontier</b>',
-          title: 'Amazon Will Spend Up to $100 Million on a Startup\u2019s Laboratories to Find Materials for Its Own Data Centres, Planes and Chips',
+          title: 'Amazon wants better jet fuel and cooler servers. It\u2019s betting on a robot lab.',
           summary: 'Amazon will invest up to $100 million in AI and robotics laboratories run by Lila Sciences under a programme called Amazon Discovery Labs, starting with four of Amazon\u2019s own problems: cooler data centres, lower-carbon fuels, heat-sealable packaging coatings, and material flaws that cause errors in quantum computers. The figure is a ceiling, not a sum spent.'
         },
         {
@@ -9424,6 +9452,35 @@ footer .foot-links a[href^="mailto:"]{padding:0;margin:0}
   (function renderTopicsIndex(){
     var box = document.getElementById('topics-list');
     if (!box) return;
+    var qHead = document.createElement('p');
+    qHead.className = 'topics-qhead mono';
+    qHead.textContent = 'Start with a question';
+    box.appendChild(qHead);
+    TOPIC_ORDER.forEach(function(tslug){
+      var t = TOPICS[tslug];
+      if (!t || !t.q) return;
+      var keys = topicArticleKeys(tslug);
+      if (!keys.length) return;
+      var a = document.createElement('a');
+      a.className = 'topic-row topic-q-row';
+      a.href = '#/topic/' + tslug;
+      var top = document.createElement('span');
+      top.className = 'topic-row-top';
+      var name = document.createElement('span');
+      name.className = 'topic-name';
+      name.textContent = t.q;
+      var count = document.createElement('span');
+      count.className = 'topic-count';
+      count.textContent = t.name + ' · ' + keys.length + (keys.length === 1 ? ' story' : ' stories');
+      top.appendChild(name);
+      top.appendChild(count);
+      a.appendChild(top);
+      box.appendChild(a);
+    });
+    var dHead = document.createElement('p');
+    dHead.className = 'topics-qhead mono';
+    dHead.textContent = 'By desk and subject';
+    box.appendChild(dHead);
     TOPIC_ORDER.forEach(function(tslug){
       var t = TOPICS[tslug];
       var keys = topicArticleKeys(tslug);
@@ -9454,11 +9511,81 @@ footer .foot-links a[href^="mailto:"]{padding:0;margin:0}
     if (!t) return;
     document.getElementById('t-kicker').textContent = 'Topic';
     document.getElementById('t-title').textContent = t.name;
-    document.getElementById('t-desc').textContent = t.desc;
+    document.getElementById('t-desc').textContent = (t.q ? t.q + ' ' : '') + t.desc;
     var box = document.getElementById('t-articles');
     box.innerHTML = '';
     topicArticleKeys(tslug).forEach(function(k){ box.appendChild(buildListStory(k)); });
   }
+
+  /* ---------- Edition folio: one edition record, every surface ----------
+     The masthead folio line, the masthead place line and the footer folio
+     line all read from the current day object in RECORD_DAYS, so no surface
+     can carry a stale edition number again (the masthead and footer sat at
+     No. 030 through Edition 045 — fixed Dec 2, 2026). The static text in the
+     markup is only a first-paint fallback; the validator fails any build
+     whose fallback disagrees with the newest day object. */
+  (function syncFolio(){
+    try {
+      var day = null;
+      for (var i = 0; i < RECORD_DAYS.length; i++){ if (RECORD_DAYS[i].today){ day = RECORD_DAYS[i]; break; } }
+      if (!day) day = RECORD_DAYS[0];
+      if (!day) return;
+      var no = day.issue.replace('Issue ', '');
+      var year = (day.iso || '').slice(0, 4);
+      var mv = document.getElementById('mast-vol');
+      if (mv) mv.textContent = 'Vol. 1 — ' + no;
+      var mp = document.getElementById('mast-place');
+      if (mp) mp.textContent = day.weekday + ', ' + day.month + ' ' + day.num + ', ' + year + ' · New York';
+      var fv = document.getElementById('foot-vol');
+      if (fv) fv.textContent = 'Vol. 1 — ' + no + ' · Published by The Tomorrow Post';
+    } catch (e) {}
+  })();
+
+  /* ---------- The Record leads with the threads still moving ----------
+     The three DEVELOPING threads whose latest entry is most recent, each
+     shown with that entry as its "what changed" line, ahead of the edition
+     list. A click routes through the existing developing-story deep link. */
+  (function renderRecordThreads(){
+    var box = document.getElementById('rec-threads');
+    var list = document.getElementById('rec-threads-list');
+    if (!box || !list || typeof DEVELOPING === 'undefined') return;
+    var MON = {Jan:0, Feb:1, Mar:2, Apr:3, May:4, Jun:5, Jul:6, Aug:7, Sep:8, Oct:9, Nov:10, Dec:11};
+    function whenKey(w){
+      var m = /^([A-Z][a-z]{2}) (\d{1,2})/.exec(w || '');
+      if (!m) return -1;
+      return (MON[m[1]] || 0) * 100 + parseInt(m[2], 10);
+    }
+    var rows = [];
+    DEVELOPING.forEach(function(th){
+      if (!th.entries || !th.entries.length) return;
+      var latest = th.entries[0], best = -1;
+      th.entries.forEach(function(en){
+        var k = whenKey(en.date);
+        if (k >= best){ best = k; latest = en; }
+      });
+      rows.push({ th: th, e: latest, k: best });
+    });
+    rows.sort(function(a, b){ return b.k - a.k; });
+    rows.slice(0, 3).forEach(function(r){
+      var a = document.createElement('a');
+      a.className = 'rec-thread';
+      a.href = '#/record';
+      (function(tid){ a.addEventListener('click', function(){ pendingDevThread = tid; }); })(r.th.id);
+      var when = document.createElement('p');
+      when.className = 'rt-when mono';
+      when.textContent = 'What changed · ' + r.e.date;
+      var h = document.createElement('h3');
+      h.textContent = r.th.title;
+      var p = document.createElement('p');
+      p.className = 'rt-what';
+      p.textContent = r.e.text;
+      a.appendChild(when);
+      a.appendChild(h);
+      a.appendChild(p);
+      list.appendChild(a);
+    });
+    if (list.children.length) box.hidden = false;
+  })();
 
   /* ---------- About: editor profiles (editors layer data) ---------- */
   var pendingEditor = null;
