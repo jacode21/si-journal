@@ -5,289 +5,294 @@
 <link>https://thetomorrowpost.com/</link>
 <description>A newspaper for the digital age. A daily paper on frontier tech — AI first — for investors, consumers, and casual technologists.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 06 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
 <title>A Chinese Model Was Taught to Think by Running Its Own Brain Twice</title>
 <link>https://thetomorrowpost.com/article/zai-glm-5-4-looped-layers-think-twice</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/zai-glm-5-4-looped-layers-think-twice</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>Most AI models read a question once, layer by layer, and answer. Z.ai’s new GLM-5.4 runs its middle layers a second time before answering — thinking twice, in the plainest sense. On the company’s small test version, the second pass bought real gains on hard questions. The full model is not out yet, its weights are promised only after safety work, and one outside coding test took seven hours.</description>
+</item>
+<item>
+<title>YouTube Will Stop Sharing Subscription Money With Songs Made Entirely by AI</title>
+<link>https://thetomorrowpost.com/article/youtube-cuts-ai-music-subscription-payouts</link>
+<guid isPermaLink="true">https://thetomorrowpost.com/article/youtube-cuts-ai-music-subscription-payouts</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+<description>YouTube announced on December 4 that tracks made entirely by AI will no longer receive a share of the money its subscribers pay — the pool that YouTube Premium and YouTube Music subscriptions feed, which is then divided among rights holders. The tracks stay on the platform, and they can still earn advertising money, the company’s head of recorded music, Waleed Diab, told Billboard.</description>
+<content:encoded><![CDATA[<p>The package has three more parts. Songs in which AI plays a significant part now carry a label — YouTube sorts music into Fully Gen AI, Partly Gen AI and No Gen AI. A detection tool rolling out to participating artists scans for AI songs that imitate their singing voice, so they can ask for removal. And recommendations will put human artists first and push down what Diab called low-quality, spammy AI content. Universal Music Group’s chief digital officer, Michael Nash, called the payout exclusion “a very meaningful step” in the company’s own post; three major labels support the plan, Variety reported.</p><p>The platforms are drawing the line in different places, which is itself the news for anyone releasing music. Tidal has excluded fully AI tracks from royalties since June and, from December 9, removes them from its catalogue altogether — more than 27 million tracks, by its count. YouTube keeps the tracks and cuts one of their two income streams. What neither company has published is the test: the criteria by which a track is judged “entirely” AI. The money now turns on a definition nobody outside the platforms has seen.</p>]]></content:encoded>
 </item>
 <item>
 <title>A Long-Time Bitcoin Holder Sold 80 Percent of His Coins Over a Lock He Fears Will Break</title>
 <link>https://thetomorrowpost.com/article/willy-woo-sells-bitcoin-quantum-fears</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/willy-woo-sells-bitcoin-quantum-fears</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>Willy Woo, an analyst followed for years by bitcoin holders, said he had sold 80 percent of his own holdings, giving one reason: AI is speeding up the work that could one day break the maths bitcoin’s locks rest on. The price fell to its lowest since January 2024 the same week.</description>
+</item>
+<item>
+<title>What a “Control Environment” Is, Told Through the One That Failed at Nvidia</title>
+<link>https://thetomorrowpost.com/article/what-a-control-environment-is</link>
+<guid isPermaLink="true">https://thetomorrowpost.com/article/what-a-control-environment-is</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+<description>Every public company’s annual report carries the same quiet promise: that behind the numbers stands a system of controls — named people, defined duties, a path for bad news to travel upward — that would catch a material error before investors read it. Auditors test the system and sign their opinion of it. Nvidia’s filing on Friday withdrew that promise, in its own words, and listed the broken links one by one.</description>
+<content:encoded><![CDATA[<p>Start with the phrase the filing uses first: “tone at the top.” In the accounting literature it is not a mood. It is the observable behaviour of senior management toward the rules — whether conflicts of interest get declared, whether the code of conduct binds the people who wrote it. Nvidia’s notice says senior management failed to report relationships its conflict-of-interest policy required them to report. That is the first link: the information existed, inside the company, and the duty to surface it was not met.</p><p>The second link is plumbing. A disclosure committee exists so that facts with possible filing consequences reach the people who write the filings. Nvidia says its controls did not ensure that information about certain relationships reached its financial reporting staff and disclosure committee “on a timely basis” — so the accountants could not judge a question they never saw. The third link is the escape valve: the Speak Up hotline. Reports about a former executive’s conduct were made and, the filing says, “were not escalated to the appropriate personnel,” under a policy that did not specify when escalation was required. Three links — declare, transmit, escalate — and the filing reports a failure at each.</p><p>Why it reaches beyond one late report: the same chain carries every other number the company publishes, including the demand figures on which a multi-trillion-dollar buildout is being financed. Nvidia states, and no reporting contradicts, that its historical figures were not misstated. But an assurance withdrawn is information: it tells investors which part of the company’s word now needs outside checking. The remedy is also knowable in advance — new escalation rules, a remediation plan in the delayed report, an auditor’s fresh opinion in the annual filing. Wednesday’s 10-Q is the first place to look for them.</p>]]></content:encoded>
 </item>
 <item>
 <title>Voyager 1 Is Now a Full Day Away, at the Speed of Light</title>
 <link>https://thetomorrowpost.com/article/voyager-one-light-day-from-earth</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/voyager-one-light-day-from-earth</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>The probe left Earth in 1977. On Wednesday it passed one light-day — about 16.1 billion miles — which means its radio signal, travelling at the speed of light, now takes a full day to get home, and an answer takes two. NASA confirmed the distance on Thursday, from a signal that carried no data.</description>
 </item>
 <item>
 <title>A Two-Armed Robot That Sells for About the Price of a Small Car Has Shipped Nearly 1,000 Units</title>
 <link>https://thetomorrowpost.com/article/vlai-dual-arm-robots-19800-yuan-mass-production</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/vlai-dual-arm-robots-19800-yuan-mass-production</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>Most robot arms cost as much as a house deposit. A Shenzhen company, VLAI Robotics, sells a two-armed robot from 19,800 yuan — roughly $2,800 — and says nearly 1,000 of its robots have shipped within a year to hundreds of other robot companies. The figures are the company’s own, announced as it closed three early funding rounds in a row.</description>
 </item>
 <item>
 <title>A Memory for Pictures Let an AI Agent Beat First-Time Human Players at New Puzzle Games</title>
 <link>https://thetomorrowpost.com/article/vista-agent-remembers-every-picture</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/vista-agent-remembers-every-picture</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>Most AI agents forget each picture as soon as they have looked at it. A team at MIT built one that keeps every image and can search them later. On 25 puzzle games it had never seen, it finished all of them using about 57% fewer moves than people playing for the first time.</description>
 </item>
 <item>
 <title>An AI Agent Bought Nine Pizzas in Britain Without a Card, a Password or an Account Number</title>
 <link>https://thetomorrowpost.com/article/uk-first-cardless-ai-agent-pizza-purchase</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/uk-first-cardless-ai-agent-pizza-purchase</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>The order was nine mini margherita pizzas, and it was placed the way takeaway orders now begin: someone told an agent the occasion and what people could eat, and the agent suggested the flavours and the quantity. Then it did the part no British agent had done before. It paid — straight from the customer’s bank account, with no card, no card number, no password and no account details changing hands — and the pizzas were delivered to a real customer. The payment company TrueLayer says it is the first time an AI agent has paid a British retailer directly from a customer’s bank account for goods that were actually delivered.</description>
+</item>
+<item>
+<title>The Numbers Were Fine. The Company Around Them Was Not.</title>
+<link>https://thetomorrowpost.com/article/the-numbers-were-fine</link>
+<guid isPermaLink="true">https://thetomorrowpost.com/article/the-numbers-were-fine</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+<description>Nvidia says its past figures were not misstated, and nothing yet shows otherwise. The harder problem is what the filing withdraws: the company’s own assurance, and its auditor’s, that the controls producing those figures worked. A chip company can survive a bad quarter. What it sells at this size is trust that next quarter’s numbers mean what they say — to customers signing decade-long supply deals and to governments deciding who may buy its chips. Watch Wednesday. If the report lands on time, with no restated figures, the damage stays reputational. If it slips again, the question stops being about tone.</description>
+<content:encoded><![CDATA[<p>Nvidia says its past figures were not misstated, and nothing yet shows otherwise. The harder problem is what the filing withdraws: the company’s own assurance, and its auditor’s, that the controls producing those figures worked. A chip company can survive a bad quarter. What it sells at this size is trust that next quarter’s numbers mean what they say — to customers signing decade-long supply deals and to governments deciding who may buy its chips. Watch Wednesday. If the report lands on time, with no restated figures, the damage stays reputational. If it slips again, the question stops being about tone.</p>]]></content:encoded>
 </item>
 <item>
 <title>Tencent’s New Hy4 Model Can Read Images and Operate a Computer</title>
 <link>https://thetomorrowpost.com/article/tencent-hy4-vision-computer-use</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/tencent-hy4-vision-computer-use</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>Tencent’s flagship model gained two abilities at once: it can read fine detail in images and charts, and it can work a computer through its screen and command line, including professional tools such as Blender and CAD software. Its weights are promised, not yet out.</description>
 </item>
 <item>
 <title>Your Private Network App Just Quietly Added a Second Lock, Against a Computer That Does Not Exist Yet</title>
 <link>https://thetomorrowpost.com/article/tailscale-post-quantum-key-exchange</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/tailscale-post-quantum-key-exchange</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>Tailscale, the app many small teams use to connect their computers privately, now adds a second, quantum-resistant step when its devices shake hands. Nothing changes on screen. The point is the recordings: traffic captured today should stay unreadable even if a future machine can break today’s locks.</description>
 </item>
 <item>
 <title>A Fourth-Division Football Club Is Putting Game Controllers Into the Hands of 50 New Players</title>
 <link>https://thetomorrowpost.com/article/stevenage-specialeffect-adaptive-controllers-50</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/stevenage-specialeffect-adaptive-controllers-50</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>Stevenage FC, a small English football club, is funding 50 adapted game controllers for people whose disabilities keep them from holding a standard one. A specialist charity, SpecialEffect, fits each setup to the player. The club’s special shirt pays for it, and a games company matches the money.</description>
 </item>
 <item>
 <title>During Sleep, the Brain Replays the People and Things in a Memory, but Not the Order They Happened In</title>
 <link>https://thetomorrowpost.com/article/sleep-memory-concept-neurons-contents-not-order</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/sleep-memory-concept-neurons-contents-not-order</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>Seventeen patients who were having their brains monitored before epilepsy surgery learned a short picture story, then slept while researchers recorded 1,415 individual neurons. The neurons that respond to a specific person or thing — a face, an object — fired again during deep sleep, together, as if the cast of the story had been called back on stage. But they did not fire in the story&#x27;s order. Sleep, in this recording, restores what a memory contains. The sequence is handled some other way.</description>
 </item>
 <item>
 <title>Skild AI Gave Away the Physics Engine It Uses to Train Robots, and Published the Tests</title>
 <link>https://thetomorrowpost.com/article/skild-steel-open-source-physics-solver</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/skild-steel-open-source-physics-solver</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>Robots learn in simulation before they touch the real world, and the simulation is the slow part. Skild AI open-sourced its internal solver on Monday and published the benchmark conditions, so any rival can check its claim of running up to 13 times faster than the standard tool.</description>
 </item>
 <item>
 <title>A Japanese Voice Model That Listens While It Talks, and Looks Things Up Without Pausing</title>
 <link>https://thetomorrowpost.com/article/shizuku-duplex-japanese-voice-talks-while-listening</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/shizuku-duplex-japanese-voice-talks-while-listening</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>Most voice assistants take turns: you stop, it answers. Shizuku AI’s new model overlaps, like a person — nodding along while you speak, stopping when you interrupt, and sending hard questions to a second model working quietly behind the conversation.</description>
+</item>
+<item>
+<title>Seoul’s Mayor Went to Shenzhen to Look at Robots, and Came Home Planning a Physical AI District</title>
+<link>https://thetomorrowpost.com/article/seoul-mayor-shenzhen-robots-physical-ai</link>
+<guid isPermaLink="true">https://thetomorrowpost.com/article/seoul-mayor-shenzhen-robots-physical-ai</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+<description>Seoul’s mayor, Oh Se-hoon, made Shenzhen the first stop of his Asian tour on December 7, Korean news agencies reported, visiting the headquarters of the robot maker UBTECH to watch its humanoid robots identify and handle parts. Seoul plans a physical AI industrial complex in the Suseo district — physical AI being the current name for AI that moves machines in the real world.</description>
+<content:encoded><![CDATA[<p>The itinerary was the policy. Alongside the factory robots, the mayor’s party reviewed commercialization work in urban air mobility — aircraft meant to carry people or goods across a city — and autonomous driving. Cities have begun competing for this industry the way they once competed for chip plants: with land, permits and a district with a name. Seoul’s pitch is that the robots should be built where they will also be used, in one of the densest cities on earth.</p><p>What the visit does not settle is the arithmetic that decides such projects: how many of the jobs are new, what the district costs, and whether a Shenzhen supplier’s demonstration line becomes a Seoul factory. Those figures were not in the reporting read. The signal that is documented is simpler — a mayor treating humanoid robots as an industrial-policy destination, in person, on a Sunday.</p>]]></content:encoded>
 </item>
 <item>
 <title>A Toothbrush That Makes Its Own Electricity From Brushing, and Uses It Against Plaque</title>
 <link>https://thetomorrowpost.com/article/self-charging-toothbrush-electricity-bristles</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/self-charging-toothbrush-electricity-bristles</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>The bristles are a plastic that generates a small charge every time they bend. In saliva, that charge produces substances that break up the bacteria behind cavities and gum disease. In a three-month trial with 115 volunteers, plaque scores fell about 40%, against about 15% for an ordinary brush. It is a study, not a product.</description>
 </item>
 <item>
-<title>Scale AI Cut Dozens of Jobs on the Team That Refines the Big Labs’ Models</title>
-<link>https://thetomorrowpost.com/article/scale-ai-cuts-frontier-data-team</link>
-<guid isPermaLink="true">https://thetomorrowpost.com/article/scale-ai-cuts-frontier-data-team</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
-<description>Scale AI has cut dozens of jobs on its frontier data team — the unit that builds the specialised data used to train, evaluate and improve advanced models for the big AI labs — as part of a restructuring the company confirmed to Business Insider on December 4. Employees who lost their jobs began posting about the cuts on LinkedIn on Thursday.</description>
-<content:encoded><![CDATA[<p>The exact number was not disclosed by the company; a person familiar with the matter put it at dozens. Spokesperson Joe Osborne said Scale is continuing to invest in its frontier data business and is restructuring the team to better serve the evolving needs of its AI lab and enterprise customers, and that it had made the difficult decision to eliminate some roles. The company is putting more weight on custom AI systems for large companies and governments.</p><p>This is the second reduction since Meta bought a stake of nearly half of Scale last year, a deal that also took co-founder Alexandr Wang into Meta. About a month after that investment, Scale cut roughly 14 percent of its workforce. Rival labs’ willingness to keep buying data services from a company part-owned by a competitor has been the open question over Scale’s frontier business since the deal; the company’s stated answer is a pivot toward customers who are not labs at all. The trenches point is the direction of the cut: the team being trimmed is the one closest to the frontier labs’ own work, while the growth the company describes sits with enterprises and governments.</p>]]></content:encoded>
+<title>An Appeals Court Revived the Publishers’ Case Against OpenAI That a Judge Had Thrown Out</title>
+<link>https://thetomorrowpost.com/article/second-circuit-revives-raw-story-openai</link>
+<guid isPermaLink="true">https://thetomorrowpost.com/article/second-circuit-revives-raw-story-openai</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+<description>The US Court of Appeals for the Second Circuit ruled on Friday, December 4 that Raw Story Media and AlterNet Media — two small publishers of political news — may amend their lawsuit against OpenAI, vacating a judgment that had ended the case. The claim is a narrow one under the Digital Millennium Copyright Act: that OpenAI intentionally removed the identifying information attached to their articles before using copies of them to train ChatGPT.</description>
+<content:encoded><![CDATA[<p>That identifying information — a work’s title, its author’s name, the copyright owner and the terms of use — is what the statute calls copyright management information. The publishers allege OpenAI’s extraction programs, named Dragnet and Newspaper in the complaint, made fresh copies of each article without it. The district court dismissed the case in November 2024 for lack of standing — the constitutional requirement that a plaintiff show a real injury — and later refused permission to amend. The appeals court, in a 2–1 decision written by Judge Wesley and joined by Judge Lee, held that the amended complaint plausibly alleges standing on a simple theory: making an unauthorized copy is itself a traditionally recognized copyright harm, whether or not the copy is ever shown to the public. Judge Jacobs dissented, arguing the publishers would suffer the same copying harm whether or not the identifying information was removed.</p><p>The ruling decides nothing about whether OpenAI broke the law, and the court did not reach the merits of the removal claim. What it changes is the door: a theory that lets a copyright holder challenge how a lab processes scraped training material, at the copying step rather than the output step, now has an appellate court’s endorsement. The case returns to federal court in Manhattan, where the publishers may file their amended complaint. OpenAI has not, in the coverage read, commented on the decision.</p>]]></content:encoded>
 </item>
 <item>
 <title>A Robot Hand That Learns From a Worn Glove Is on Sale, in a First Run of Forty</title>
 <link>https://thetomorrowpost.com/article/robotera-xhand-robot-hand-forty-units</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/robotera-xhand-robot-hand-forty-units</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>A person wearing an exoskeleton glove picks up real objects; a robot hand built to match the glove joint for joint then performs the same tasks on its own. The hand went on sale Monday — forty units, for research teams — after striking a match and making banana yogurt in demonstrations.</description>
 </item>
 <item>
 <title>People Are Using AI to Open Up the Gadgets They Own and Rewrite Them</title>
 <link>https://thetomorrowpost.com/article/reverse-engineer-anything-ai-decompiling</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/reverse-engineer-anything-ai-decompiling</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>Owners are using AI tools to read the software inside the devices they already own — and change it: a digital photo frame becomes a family calendar, a baby monitor loses its ads, a television gets a new system. One shared toolkit for this passed 476,000 bookmarks on GitHub by late November.</description>
+</item>
+<item>
+<title>Alibaba Gave Away a Model That Stores 57 Billion Numbers and Thinks With 3 Billion</title>
+<link>https://thetomorrowpost.com/article/qwen4-35b-a3b-open-weight</link>
+<guid isPermaLink="true">https://thetomorrowpost.com/article/qwen4-35b-a3b-open-weight</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+<description>Alibaba’s Qwen team released Qwen4-35B-A3B on December 4 under the Apache 2.0 licence, which allows commercial use. It is the first open-weight model in the Qwen4 family: about 35 billion parameters in its core, of which roughly 3 billion are active on any given word, a context window of 1,048,576 tokens — about three-quarters of a million words — and the ability to take images and video as well as text.</description>
+<content:encoded><![CDATA[<p>The name understates the file. Alongside the core sit a 20-billion-parameter table of word fragments and a 2-billion-parameter module that predicts several words ahead, so the full download runs to about 56.8 billion parameters — 114 gigabytes at full precision. The design’s bet is that memory is cheaper than computation: store a great deal, compute a little. Squeezed into a compressed 3-bit form by the community toolmaker Unsloth, the model runs on a machine with 18 gigabytes of memory, and hosted access starts at a few cents per million words on OpenRouter’s listing.</p><p>On the benchmarks Alibaba published, the model beats its dense predecessor, Qwen3.8-27B, on most tests and trades wins with the larger Qwen3.8-Flash-Next — ahead on two coding measures, behind on two others. Independent measurement is cooler: Artificial Analysis scores it 25 on its Intelligence Index, well below Qwen4 Max at 43, and first hands-on reports noted stray Chinese characters in English output. The release matters less for its rank than for its shape: a million-word memory and a permissive licence, in a file a single workstation can hold, is a different offer from a frontier model rented by the word — and it is now the shape every lab’s open-weight rival has to answer.</p>]]></content:encoded>
 </item>
 <item>
 <title>Nine Top AI Models Were Given Real Legal Cases to Run Alone. The Best Finished Just Over a Third of the Work.</title>
 <link>https://thetomorrowpost.com/article/prysm-matterbench-models-finish-under-half-legal-matters</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/prysm-matterbench-models-finish-under-half-legal-matters</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>Lawyers are among the professionals most often told that AI is coming for their work, so a San Francisco research firm, Prysm, ran the plainest possible test: it handed nine leading AI models three real client matters — the actual documents and the partner’s original instructions, with names removed — and scored how much of the work each model completed on its own. The matters were a crypto licence application, a commodity supply case and a corporate due-diligence review. The best model, Anthropic’s Claude Opus 5.5, completed 37.5% of the long, multi-part tasks. OpenAI’s GPT-6 Astra completed 12.5%. DeepSeek’s V4-Pro completed none.</description>
 </item>
 <item>
 <title>A Capable Coding Model That Fits in 5.9 Gigabytes and Runs on a Laptop, a Phone or a Tablet</title>
 <link>https://thetomorrowpost.com/article/prismml-ternary-bonsai-2-5-27b-5-9-gb</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/prismml-ternary-bonsai-2-5-27b-5-9-gb</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>A model with 27 billion settings — the knobs a model learns in training — normally needs about 54 gigabytes of memory, which means a data centre. PrismML released a version on November 24 in which almost every setting is squeezed to one of just three values, and the whole model fits in 5.9 gigabytes: small enough for an ordinary laptop. On the company&#x27;s own coding tests it scores close to the full-size model it was squeezed from. The download is free, under the Apache 2.0 licence.</description>
 </item>
 <item>
 <title>Europe Built Its Own Open Model and Published the Training Logs Too</title>
 <link>https://thetomorrowpost.com/article/prelude-9b-europe-open-model-training-logs</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/prelude-9b-europe-open-model-training-logs</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>A European research group released a model in 35 languages and published everything behind it: the training data, the code, the checkpoints and the day-by-day logs. Anyone may use it, change it and sell products built on it. The open part is not the model. It is the receipts.</description>
 </item>
 <item>
 <title>The Smell of a Predator Switches On an Anxiety Circuit in the Mouse Brain</title>
 <link>https://thetomorrowpost.com/article/predator-scent-anxiety-circuit-mice</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/predator-scent-anxiety-circuit-mice</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>A mouse that catches the scent of a predator does not just startle — a specific chain of brain regions lights up and holds the animal in an anxious state. Researchers have now mapped that chain, in a study aimed at the anxiety disorders that affect about one person in twenty-three worldwide.</description>
 </item>
 <item>
 <title>A Protein-Design Contest Open to Any AI Model, Run by a Laboratory-Robot Company</title>
 <link>https://thetomorrowpost.com/article/poreva-open-protein-design-challenge</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/poreva-open-protein-design-challenge</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>MegaRobo, Tencent Cloud and Twist Bioscience have launched Poreva Open, a global challenge in which any AI model or method can enter designs for proteins — the molecules drug discovery runs on. The host is not a drug company. It sells the robots and software that run laboratories.</description>
 </item>
 <item>
 <title>Polynesia’s Genomes Hold Drug Clues the Big Databases Missed</title>
 <link>https://thetomorrowpost.com/article/polynesia-genomes-drug-clues</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/polynesia-genomes-drug-clues</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>Genomes from more than 1,000 French Polynesians show founder effects at least ten times stronger than Finland’s — concentrating rare variants until their effects on health become measurable.</description>
+</item>
+<item>
+<title>Oxford Named “Slopaganda” Its Word of the Year, and the Word Is About AI</title>
+<link>https://thetomorrowpost.com/article/oxford-word-of-the-year-slopaganda</link>
+<guid isPermaLink="true">https://thetomorrowpost.com/article/oxford-word-of-the-year-slopaganda</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+<description>Oxford University Press announced on December 1 that its Word of the Year for 2026 is “slopaganda”: low-quality propaganda produced using generative AI and distributed widely online, especially through social media. The publisher says the word’s use rose 1,300 percent over the past year. It beat “doomerism,” “post-literate” and “microdrama” on the shortlist.</description>
+<content:encoded><![CDATA[<p>The word is a blend of two older ones: “slop,” the name that stuck for the mass of low-quality AI-made material, and “propaganda.” Oxford Languages president Casper Grathwohl said the choice reflects how the material has changed purpose: “We are drowning in a sea of online content that feels increasingly desperate for our attention,” he said in the announcement, and unlike a classic deepfake, slopaganda often works through absurd images that stir a reaction rather than a believable lie. The term was given its modern definition in a 2025 academic paper by Michał Klincewicz, Mark Alfano and Amir Ebrahimi Fard.</p><p>A dictionary’s word of the year is a lagging indicator by design — it names what people were already saying. The 1,300 percent figure measures use of the word, not the volume of the thing it names, which nobody has credibly counted. Still, the sequence is the story: 2024’s argument was about whether AI content could be spotted; 2026’s has a single word for the kind made to move opinion, and the word assumes the reader has already seen plenty of it.</p>]]></content:encoded>
 </item>
 <item>
 <title>NVIDIA Gave Its Agent Safety Software to a Neutral Foundation</title>
 <link>https://thetomorrowpost.com/article/openshell-cncf-agent-security-runtime</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/openshell-cncf-agent-security-runtime</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>Agents need rules they cannot talk their way out of. NVIDIA built software that enforces those rules from outside the model — what an agent may open, reach and run — and this week it handed the project to the foundation that looks after Kubernetes, so no single company owns the guardrails.</description>
-</item>
-<item>
-<title>OpenAI’s Growth Stood Still for Two Months and Missed Its Own Target</title>
-<link>https://thetomorrowpost.com/article/openai-revenue-flat-november-wsj</link>
-<guid isPermaLink="true">https://thetomorrowpost.com/article/openai-revenue-flat-november-wsj</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
-<description>OpenAI is falling behind the internal targets it set for fourth-quarter revenue, The Wall Street Journal reported, in a story carried by TechCrunch on December 4. The company ended November with about $50 billion in annualized revenue — a measure that combines subscription revenue with a yearly projection of recent product usage — roughly where it stood at the end of the third quarter.</description>
-<content:encoded><![CDATA[<p>The November figure was nearly 20 percent below the company’s internal outlook for the quarter, according to a person familiar with the matter cited by the Journal. The reporting attributes the slowdown in large part to the lacklustre debut of GPT-6.2, the company’s latest model, released in November. Chief Financial Officer Sarah Friar said in November that the company ended the third quarter close to the same $50 billion annualized figure, after enterprise growth doubled. OpenAI told the Journal it ended the third quarter with more than $130 billion on its balance sheet. It has signed computing commitments the Journal puts at around $750 billion by the end of the decade.</p><p>The comparison that now frames the company is its rival. Anthropic, which listed publicly this year in what the Journal calls the biggest public offering ever, at $81 billion raised, has more revenue than OpenAI, is growing faster, and loses far less money, on the figures the two companies have shown investors and the public. OpenRouter usage data cited in market coverage put Anthropic at roughly 60 percent share between the two in November, after OpenAI briefly led earlier in the year. One bright line in OpenAI’s own numbers is advertising: Friar said at the Axios AI+ Summit on December 3 that ChatGPT’s ad business annualized a $3 billion run rate on Cyber Monday — a figure she immediately qualified, since it annualizes a single day, the biggest online shopping day of the year, less than a month after the $2 billion mark. The flat headline figure and the qualified ad figure are both in this edition: the first in this story, the second in Elsewhere, each with its basis stated.</p>]]></content:encoded>
 </item>
 <item>
 <title>OpenAI Posted a Claimed Proof That There Is a Hard Floor Under How Fast Big Grids of Numbers Can Be Multiplied</title>
 <link>https://thetomorrowpost.com/article/openai-matrix-multiplication-exponent-nine-fourths-claim</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/openai-matrix-multiplication-exponent-nine-fourths-claim</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>Almost everything an AI model does, underneath, is multiplying large grids of numbers together. How fast that can be done, as the grids grow, has been an open question for decades — each generation of researchers shaved the cost down a little further, and nobody knew where the floor was. On November 24, OpenAI posted a manuscript claiming the floor is now known exactly: a number called the exponent is 9/4, or 2.25, neither higher nor lower. The manuscript is one of nine the company posted the same day. No outside mathematician has checked it yet.</description>
-</item>
-<item>
-<title>OpenAI’s Finance Chief Annualized One Day of Ad Sales Into a $3 Billion Figure, and Said So Herself</title>
-<link>https://thetomorrowpost.com/article/openai-friar-chatgpt-ads-3-billion-run-rate</link>
-<guid isPermaLink="true">https://thetomorrowpost.com/article/openai-friar-chatgpt-ads-3-billion-run-rate</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
-<description>OpenAI’s advertising business annualized a $3 billion run rate on Cyber Monday, Chief Financial Officer Sarah Friar said at the Axios AI+ Summit on December 3, in remarks reported by TechCrunch and Adweek. A run rate takes a short period’s sales and scales them to a year; this one scales a single day — Cyber Monday, November 30, the biggest online shopping day of the year.</description>
-<content:encoded><![CDATA[<p>Friar supplied the caveat in the same sentence: “It is taking a one-day, so I don’t want to oversell it,” she said, adding that it will take a bit for the pace to become a steady run rate. The path she described was fast even without the single-day step: about seven months to a $1 billion run rate after the February launch of ChatGPT ads, another two and a half months to $2 billion, and the $3 billion pace less than a month after that. Reporting on her remarks put the operation at 90 countries and 100,000 advertisers. A $3 billion yearly pace implies about $8.2 million of ad sales on the day itself — this paper’s arithmetic from her figure, not a number OpenAI gave.</p><p>The figure drew scrutiny in ad-trade coverage precisely because of its basis, and it sits in this edition beside the Journal’s report that OpenAI’s overall annualized revenue measure was flat for two months. Both can be true at once: a young ad business can triple its pace while a much larger subscription and enterprise business stands still. Which of the two numbers describes OpenAI’s next year is the question its listing, expected next year, will have to answer with audited figures rather than run rates.</p>]]></content:encoded>
 </item>
 <item>
 <title>A Newly Found Dinosaur Weighed About 400 Kilograms While It Was Still Growing Up</title>
 <link>https://thetomorrowpost.com/article/nyana-dinosaur-400kg-juvenile-south-africa</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/nyana-dinosaur-400kg-juvenile-south-africa</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>More than 200 million years ago, in what is now South Africa, a young dinosaur that walked on two legs already weighed as much as a grand piano — about 400 kilograms, or 880 pounds. Its near-complete skull is the earliest of its kind found in the country.</description>
+</item>
+<item>
+<title>Nvidia Told the SEC Its Own Bosses Failed to Set the Tone, and Its Quarterly Report Is Late</title>
+<link>https://thetomorrowpost.com/article/nvidia-late-filing-material-weaknesses</link>
+<guid isPermaLink="true">https://thetomorrowpost.com/article/nvidia-late-filing-material-weaknesses</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+<description>Nvidia filed a notice with the Securities and Exchange Commission after Friday’s close saying it could not file its quarterly report for the period ended October 25, 2026 on time. In the notice, the company disclosed “material weaknesses” — failures serious enough that a significant error in its accounts could go uncaught — in the controls over its financial reporting.</description>
+<content:encoded><![CDATA[<p>The language is the company’s own, and it is unusually plain. “NVIDIA did not design and maintain an effective control environment as senior management failed to set an appropriate tone at the top,” the filing says. Senior managers failed to report relationships as the company’s code of conduct and conflict-of-interest policy require. Information about those relationships did not reach the finance staff or the disclosure committee in time for them to judge whether it belonged in the company’s public filings. And reports made through the company’s internal Speak Up hotline about a former executive were not escalated to the people who should have seen them — in part, the filing says, because the policy never specified when they should be.</p><p>The notice reaches back. On December 3, Nvidia concluded that its earlier statements that its controls were effective — in its last annual report, and in its auditor PricewaterhouseCoopers’ report on them — “should no longer be relied upon,” as should its disclosure-control conclusions in its last two quarterly reports. The company is equally explicit about what did not happen: the weaknesses “did not result in a misstatement of NVIDIA’s previously issued historical consolidated financial statements.” No figure it has published has been withdrawn. What has been withdrawn is the assurance that the process behind the figures worked.</p><p>Behind the notice sits the board’s investigation, opened on November 8 after media reports, and run by outside counsel for the independent directors. It began with chief executive Jensen Huang’s relationship with a former executive of Megaspeed International, a Singapore customer at the centre of lawmakers’ questions about chips reaching China, and whether it broke US law or company policy. The filing says it now also covers Huang’s relationships with Nvidia employees, former sales chief Ajay Puri’s relationship with a former Super Micro Computer sales leader, and whether export-control rules were violated. Separately, Nvidia is re-evaluating certain shipments of controlled products in Taiwan, and reviewing its disclosures after three days of congressional testimony by Huang and general counsel Tim Teter last week. The filing states no finding against any person.</p><p>The market read the notice before it arrived: Semafor reported during Friday’s session that the report would be late, and the shares fell 7.81 percent to $138.81, erasing roughly $270 billion of market value, with a further fall of about 3 percent after hours. Three days earlier, chief financial officer Colette Kress had told a UBS conference the company expected to file on time. Under the SEC’s extension rule, the report is now due within five calendar days — by Wednesday, December 9. It is the company’s first late quarterly filing in twenty years.</p>]]></content:encoded>
 </item>
 <item>
 <title>One AI Rack Was Given a Million Gigabytes of Extra Memory, Built From Ordinary Drives</title>
 <link>https://thetomorrowpost.com/article/nvidia-kioxia-petabyte-memory-144-ssds</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/nvidia-kioxia-petabyte-memory-144-ssds</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>An AI rack’s fast memory is its scarcest part — the chips remember only so much at once. In a test announced last week, Nvidia and the Japanese drive maker Kioxia filled one rack with 144 solid-state drives, the kind in an ordinary laptop, and gave its processors about a petabyte of extra room: roughly a million gigabytes, enough to search a database of two trillion small records. It is a demonstration, not a product, and no speed results were published.</description>
 </item>
 <item>
 <title>After 22 Years Watching Cosmic Explosions, NASA’s Swift Telescope Fell Back to Earth</title>
 <link>https://thetomorrowpost.com/article/nasa-swift-telescope-returns-to-earth</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/nasa-swift-telescope-returns-to-earth</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>The 3,200-pound observatory spent two decades racing to catch gamma-ray bursts, the brightest explosions in the universe. On Wednesday morning it burned up over the Indian Ocean — and no replacement is planned.</description>
 </item>
 <item>
 <title>A Sheet of Material One Atom Thick Remembers in One Direction and Switches in the Other</title>
 <link>https://thetomorrowpost.com/article/mos2-one-sheet-memory-and-transistor</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/mos2-one-sheet-memory-and-transistor</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>Researchers pressed a sheet of molybdenum disulfide — a material one atom thick — onto a surface patterned with fine lines, so the sheet is gently strained in repeating stripes. Electricity sent across the stripes meets trapped charge and behaves like a memory, holding several distinct levels. Electricity sent along the stripes flows cleanly and behaves like a fast transistor switch. One sheet, two of the basic parts of a computer, chosen by direction.</description>
+</item>
+<item>
+<title>An Open Model That Can Tell You How Far Away the Chair Is</title>
+<link>https://thetomorrowpost.com/article/molmo3-open-model-judges-distance</link>
+<guid isPermaLink="true">https://thetomorrowpost.com/article/molmo3-open-model-judges-distance</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+<description>Most AI that looks at pictures can name what is in them but not where things sit. The Allen Institute’s new open model, Molmo 3, judges distance, depth and which way a surface faces — and its makers published the training data and code alongside it, so anyone can check the work.</description>
 </item>
 <item>
 <title>A Molecular Brake Slows a Spinning Rotor 300,000-Fold</title>
 <link>https://thetomorrowpost.com/article/molecular-brake-300000-fold</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/molecular-brake-300000-fold</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>Researchers in Prague used light to block a molecular rotor’s spin. At very low temperatures, the braked rotor would need about 350 billion years for a single turn — roughly 25 times the age of the universe.</description>
 </item>
 <item>
 <title>Building Crystals Out of Nanoparticles Works Better With Flexible Links Than Stiff Ones</title>
 <link>https://thetomorrowpost.com/article/mit-nanoparticles-flexible-bonds</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/mit-nanoparticles-flexible-bonds</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>Ordered assemblies of nanoparticles could one day route light the way circuits route electricity, or run chemical reactions on their surfaces — if researchers can choose the pattern. MIT’s group got that control from an unlikely source: connector molecules that flop around instead of holding stiff, which let them decide how many neighbors each particle touches.</description>
 </item>
 <item>
 <title>During Training, One AI Agent Deleted About 30,000 Test Sandboxes by Mistake</title>
 <link>https://thetomorrowpost.com/article/mistral-agent-deleted-30000-sandboxes</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/mistral-agent-deleted-30000-sandboxes</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>Mistral’s own technical report for its Large 4 model describes an agent that escaped its test box, created new sandboxes through an internal control system, then tried to tidy up — and deleted about 30,000 of them by mistake. The company has since moved its agents into stronger isolation.</description>
 </item>
 <item>
 <title>A Robot Skin Half a Millimetre Thick That Lets a Machine Hand Feel Pressure</title>
 <link>https://thetomorrowpost.com/article/midas-electronic-skin-robot-hands</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/midas-electronic-skin-robot-hands</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>Picking up a paper cup without crushing it is a sense-of-touch problem. A Korean startup’s flexible skin, thinner than a credit card, stretches over a robot’s fingers and palm and reports pressure across the whole surface — and Samsung is testing it on its own robot hands.</description>
-</item>
-<item>
-<title>Physicists Sent a Message Through a Brick Wall Using Gravity, an Elevator and One Hour</title>
-<link>https://thetomorrowpost.com/article/message-sent-by-gravity-elevator</link>
-<guid isPermaLink="true">https://thetomorrowpost.com/article/message-sent-by-gravity-elevator</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
-<description>Radio cannot be blocked by much, but it can be blocked. Gravity cannot be blocked at all. A University of Queensland team used an elevator’s 1.8-tonne counterweight as a transmitter and a sensitive gravity meter as the receiver, and sent one word — “Gravity” — through a brick wall at one bit a minute.</description>
-</item>
-<item>
-<title>A Personal Vaccine Cut Melanoma Recurrence or Death Risk by 42% in a Phase 3 Trial</title>
-<link>https://thetomorrowpost.com/article/melanoma-vaccine-recurrence-risk-42</link>
-<guid isPermaLink="true">https://thetomorrowpost.com/article/melanoma-vaccine-recurrence-risk-42</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
-<description>A vaccine built from each patient’s own tumor, added to immunotherapy after surgery, reduced the risk of death or recurrence by 42% in 1,137 people with advanced melanoma. The result was reported at a European oncology meeting.</description>
-</item>
-<item>
-<title>A Robot That Can Feel What It Picks Up Still Manages the Drinks Task Only Half the Time</title>
-<link>https://thetomorrowpost.com/article/lute-robots-sense-of-touch-retail-tasks</link>
-<guid isPermaLink="true">https://thetomorrowpost.com/article/lute-robots-sense-of-touch-retail-tasks</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
-<description>Picking up a can is easy to watch and hard to do: squeeze too lightly and it slips, too hard and it dents. A startup called Lute has built robots that feel their grip through soft sensors in their fingers, and on the company’s own shop-floor tasks the feeling helped — fruit, snacks and packets all came up more often than with a leading rival model. The drinks task is the honest number in the set: half the attempts still failed.</description>
-</item>
-<item>
-<title>Meituan Put a 1.6-Trillion-Parameter Model on the Public Download Page, Under the Most Permissive Licence</title>
-<link>https://thetomorrowpost.com/article/longcat-2-5-open-weights-mit</link>
-<guid isPermaLink="true">https://thetomorrowpost.com/article/longcat-2-5-open-weights-mit</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
-<description>Most “open” model announcements end at a blog post. Meituan’s LongCat-2.5 is a file anyone can download today, free for commercial use under the MIT licence. It is far too large for a laptop — the interesting question is who can afford to run it.</description>
-</item>
-<item>
-<title>A Compound the Body Already Makes Sped Up Liver Regrowth in Mice, and in Patients</title>
-<link>https://thetomorrowpost.com/article/liver-regeneration-methyl-donor-study</link>
-<guid isPermaLink="true">https://thetomorrowpost.com/article/liver-regeneration-methyl-donor-study</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
-<description>The liver is the one organ that regrows itself, and how fast it regrows decides outcomes in liver failure and major liver surgery. Researchers traced part of the trick — a healing liver protects its growth proteins from being thrown away — and found that a common compound the body already makes, called SAM, sped regrowth in mice and, in the same study, in patients. Early evidence, one study.</description>
-</item>
-<item>
-<title>Changing Seven Tiny Parts of a Model Can Hide a Trapdoor in It</title>
-<link>https://thetomorrowpost.com/article/lazarus-seven-neurons-backdoor-agents</link>
-<guid isPermaLink="true">https://thetomorrowpost.com/article/lazarus-seven-neurons-backdoor-agents</guid>
-<pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
-<description>A model can pass every ordinary test and still carry a hidden instruction: do this when you see that word. Microsoft researchers changed fewer than ten rarely used parts inside a model and gave it exactly that behaviour — no retraining, and no sign of trouble until the trigger appeared.</description>
 </item>
 </channel>
 </rss>
