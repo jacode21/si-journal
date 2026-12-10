@@ -5,292 +5,290 @@
 <link>https://thetomorrowpost.com/</link>
 <description>A newspaper for the digital age. A daily paper on frontier tech — AI first — for investors, consumers, and casual technologists.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 09 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
 <title>A Chinese Model Was Taught to Think by Running Its Own Brain Twice</title>
 <link>https://thetomorrowpost.com/article/zai-glm-5-4-looped-layers-think-twice</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/zai-glm-5-4-looped-layers-think-twice</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>Most AI models read a question once, layer by layer, and answer. Z.ai’s new GLM-5.4 runs its middle layers a second time before answering — thinking twice, in the plainest sense. On the company’s small test version, the second pass bought real gains on hard questions. The full model is not out yet, its weights are promised only after safety work, and one outside coding test took seven hours.</description>
+</item>
+<item>
+<title>Two Lab Researchers Left to Build the Tool That Opens Up Robot Brains</title>
+<link>https://thetomorrowpost.com/article/world-mechanics-robot-interpretability-stealth</link>
+<guid isPermaLink="true">https://thetomorrowpost.com/article/world-mechanics-robot-interpretability-stealth</guid>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+<description>World Mechanics emerged from stealth on December 9 with a $30 million pre-seed round led by Andreessen Horowitz, with Radical Ventures and Laude Ventures participating. The company builds interpretability tools for the AI models that control robots — software that inspects a model’s internal activity so engineers can check what it registered before it acted.</description>
+<content:encoded><![CDATA[<p>The founding team is the story. Sonia Joseph was a researcher on Meta FAIR’s JEPA world-model team, where she also led an internal interpretability community of more than 150 researchers, engineers and product managers. Constantin Venhoff did research stints at Meta and Anthropic during his doctorate; Ananya Kachru is the third co-founder. The company is a public benefit corporation, runs from San Francisco, and plans a Montreal office in early 2027. Early customer work spans security, healthcare and aerospace, with undisclosed San Francisco robotics firms among the first collaborators. As one published example of the research direction, the team describes directional concepts inside a physical model encoded on a 60-dimensional structure, with groups of neurons acting like a compass.</p><p>Joseph’s framing to TechCrunch was direct: a hallucinating surgery robot is, in her words, objectively bad. Interpretability has usually been a safety team’s internal cost. World Mechanics is selling it as the product, at pre-seed scale, to the industry this edition’s Lead just consolidated further — the buyers are the labs and robot makers whose models are moving from demonstrations into factories and hospitals, where “the model decided” is not an acceptable incident report. Laude Ventures wrote the first cheque through its Slingshots research grants programme; a16z partner Justine Moore takes a board observer seat.</p>]]></content:encoded>
 </item>
 <item>
 <title>A Long-Time Bitcoin Holder Sold 80 Percent of His Coins Over a Lock He Fears Will Break</title>
 <link>https://thetomorrowpost.com/article/willy-woo-sells-bitcoin-quantum-fears</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/willy-woo-sells-bitcoin-quantum-fears</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>Willy Woo, an analyst followed for years by bitcoin holders, said he had sold 80 percent of his own holdings, giving one reason: AI is speeding up the work that could one day break the maths bitcoin’s locks rest on. The price fell to its lowest since January 2024 the same week.</description>
 </item>
 <item>
 <title>Voyager 1 Is Now a Full Day Away, at the Speed of Light</title>
 <link>https://thetomorrowpost.com/article/voyager-one-light-day-from-earth</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/voyager-one-light-day-from-earth</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>The probe left Earth in 1977. On Wednesday it passed one light-day — about 16.1 billion miles — which means its radio signal, travelling at the speed of light, now takes a full day to get home, and an answer takes two. NASA confirmed the distance on Thursday, from a signal that carried no data.</description>
 </item>
 <item>
 <title>A Two-Armed Robot That Sells for About the Price of a Small Car Has Shipped Nearly 1,000 Units</title>
 <link>https://thetomorrowpost.com/article/vlai-dual-arm-robots-19800-yuan-mass-production</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/vlai-dual-arm-robots-19800-yuan-mass-production</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>Most robot arms cost as much as a house deposit. A Shenzhen company, VLAI Robotics, sells a two-armed robot from 19,800 yuan — roughly $2,800 — and says nearly 1,000 of its robots have shipped within a year to hundreds of other robot companies. The figures are the company’s own, announced as it closed three early funding rounds in a row.</description>
 </item>
 <item>
 <title>A Memory for Pictures Let an AI Agent Beat First-Time Human Players at New Puzzle Games</title>
 <link>https://thetomorrowpost.com/article/vista-agent-remembers-every-picture</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/vista-agent-remembers-every-picture</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>Most AI agents forget each picture as soon as they have looked at it. A team at MIT built one that keeps every image and can search them later. On 25 puzzle games it had never seen, it finished all of them using about 57% fewer moves than people playing for the first time.</description>
 </item>
 <item>
 <title>An AI Agent Bought Nine Pizzas in Britain Without a Card, a Password or an Account Number</title>
 <link>https://thetomorrowpost.com/article/uk-first-cardless-ai-agent-pizza-purchase</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/uk-first-cardless-ai-agent-pizza-purchase</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>The order was nine mini margherita pizzas, and it was placed the way takeaway orders now begin: someone told an agent the occasion and what people could eat, and the agent suggested the flavours and the quantity. Then it did the part no British agent had done before. It paid — straight from the customer’s bank account, with no card, no card number, no password and no account details changing hands — and the pizzas were delivered to a real customer. The payment company TrueLayer says it is the first time an AI agent has paid a British retailer directly from a customer’s bank account for goods that were actually delivered.</description>
-</item>
-<item>
-<title>From Today, Tidal Takes Fully AI-Made Songs Down. The Other Services Are Changing Only the Money.</title>
-<link>https://thetomorrowpost.com/article/tidal-removes-fully-ai-tracks</link>
-<guid isPermaLink="true">https://thetomorrowpost.com/article/tidal-removes-fully-ai-tracks</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
-<description>Tidal’s removal of tracks made entirely by AI takes effect today, December 9 — the step beyond the payout changes this paper has tracked all week. YouTube, in its December 4 announcement, excluded fully AI tracks from subscription payouts while leaving them up; Spotify excludes AI artist personas from recommendations by default; Tidal removes the tracks themselves.</description>
-<content:encoded><![CDATA[<p>Set side by side, the three services now draw three different lines around the same material. A fully AI-made song can be heard by a paying subscriber on YouTube and earn nothing from that subscription; it can sit on Spotify outside the recommendation system that drives most listening; on Tidal, from today, it is due to come down. Distributors are split in the same way: DistroKid and Ditto Music still deliver AI-made tracks to the services, CD Baby does not. None of the services has published the test by which a track counts as fully AI-generated, and that definition — held inside each platform — is now the operative rule for a growing catalogue of music nobody performed.</p><p>For listeners the practical effect arrives quietly: a playlist entry that was there last week is not there this week, with the reason recorded nowhere the listener can see. How many tracks Tidal actually removes in the first days is the first checkable number in this story, and no count had been published at the time of writing.</p>]]></content:encoded>
 </item>
 <item>
 <title>A Comedian Keeps Telling People the Hit Song in His Voice Is Not Him</title>
 <link>https://thetomorrowpost.com/article/theo-von-ai-song-smooth-off</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/theo-von-ai-song-smooth-off</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>Videos of an AI likeness of Theo Von singing a reggae song he never recorded have drawn millions of views, and one version reached a music download chart. Von has said on his own show, in plain words: this is not me, these are AIs.</description>
 </item>
 <item>
-<title>The Blank Spaces Are the Policy</title>
-<link>https://thetomorrowpost.com/article/the-blank-spaces-are-the-policy</link>
-<guid isPermaLink="true">https://thetomorrowpost.com/article/the-blank-spaces-are-the-policy</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
-<description>The blank spaces are the policy. California’s bill leaves its compute cap as an empty percentage and its waiting period as an empty number of days, and Microsoft’s proposal asks Congress to define dangerous after the law passes. That is not a drafting detail. Whoever fills in those blanks will set the frontier’s speed, and at present only the labs can supply the measurements those blanks need — measurements they publicly disagree about. So the first fight is not over the limit. It is over who writes the ruler. Watch the first committee draft: if it names an independent evaluator with its own data, the law is real. If it borrows a lab’s chart, it is not.</description>
-<content:encoded><![CDATA[<p>The blank spaces are the policy. California’s bill leaves its compute cap as an empty percentage and its waiting period as an empty number of days, and Microsoft’s proposal asks Congress to define dangerous after the law passes. That is not a drafting detail. Whoever fills in those blanks will set the frontier’s speed, and at present only the labs can supply the measurements those blanks need — measurements they publicly disagree about. So the first fight is not over the limit. It is over who writes the ruler. Watch the first committee draft: if it names an independent evaluator with its own data, the law is real. If it borrows a lab’s chart, it is not.</p>]]></content:encoded>
+<title>The Model Bought the Hands</title>
+<link>https://thetomorrowpost.com/article/the-model-bought-the-hands</link>
+<guid isPermaLink="true">https://thetomorrowpost.com/article/the-model-bought-the-hands</guid>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+<description>The model bought the hands. For two years the frontier labs treated the physical world as a data problem to be solved with partnerships, licences and other people’s factories. Black Forest Labs has instead bought the factory floor: the hands, the deployment engineers and the failure data that never leaves a customer’s site. That data, not the model, is what competitors cannot download. Watch the next twelve months: if BFL Robotics starts publishing deployment counts the way labs publish benchmark scores, the contest has moved. If it stays silent, this was an expensive way to hire sixty people.</description>
+<content:encoded><![CDATA[<p>The model bought the hands. For two years the frontier labs treated the physical world as a data problem to be solved with partnerships, licences and other people’s factories. Black Forest Labs has instead bought the factory floor: the hands, the deployment engineers and the failure data that never leaves a customer’s site. That data, not the model, is what competitors cannot download. Watch the next twelve months: if BFL Robotics starts publishing deployment counts the way labs publish benchmark scores, the contest has moved. If it stays silent, this was an expensive way to hire sixty people.</p>]]></content:encoded>
 </item>
 <item>
 <title>Tencent’s New Hy4 Model Can Read Images and Operate a Computer</title>
 <link>https://thetomorrowpost.com/article/tencent-hy4-vision-computer-use</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/tencent-hy4-vision-computer-use</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>Tencent’s flagship model gained two abilities at once: it can read fine detail in images and charts, and it can work a computer through its screen and command line, including professional tools such as Blender and CAD software. Its weights are promised, not yet out.</description>
 </item>
 <item>
 <title>Your Private Network App Just Quietly Added a Second Lock, Against a Computer That Does Not Exist Yet</title>
 <link>https://thetomorrowpost.com/article/tailscale-post-quantum-key-exchange</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/tailscale-post-quantum-key-exchange</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>Tailscale, the app many small teams use to connect their computers privately, now adds a second, quantum-resistant step when its devices shake hands. Nothing changes on screen. The point is the recordings: traffic captured today should stay unreadable even if a future machine can break today’s locks.</description>
 </item>
 <item>
 <title>A Fourth-Division Football Club Is Putting Game Controllers Into the Hands of 50 New Players</title>
 <link>https://thetomorrowpost.com/article/stevenage-specialeffect-adaptive-controllers-50</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/stevenage-specialeffect-adaptive-controllers-50</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>Stevenage FC, a small English football club, is funding 50 adapted game controllers for people whose disabilities keep them from holding a standard one. A specialist charity, SpecialEffect, fits each setup to the player. The club’s special shirt pays for it, and a games company matches the money.</description>
+</item>
+<item>
+<title>A Week After Its Biggest Wrapped Ever, Spotify Cut 400 Jobs</title>
+<link>https://thetomorrowpost.com/article/spotify-cuts-400-jobs-after-record-wrapped</link>
+<guid isPermaLink="true">https://thetomorrowpost.com/article/spotify-cuts-400-jobs-after-record-wrapped</guid>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+<description>Spotify said on December 9 that it will cut about 400 employees, roughly 5 percent of its workforce, and proposed further changes that could affect about 250 more roles in 2027. Its filing put fourth-quarter restructuring charges at €40 million to €45 million, mostly severance.</description>
+<content:encoded><![CDATA[<p>The cuts came a week after Spotify Wrapped set company records — more than 635 million shares and 225 million engaged users in its first 24 hours, by the company’s account. In their memo, co-chief executives Alex Norström and Gustav Söderström said the industry is going through its biggest shift since piracy and the move to mobile, and answered the obvious question directly: the business is strong, and that strength is why they are acting now. The memo does not mention AI. The layoffs span Global Units, Experience, Platform, Personalization, Markets, Subscriptions and Advertising; the company proposes closing its Netherlands office and reducing engineering in Germany, concentrating teams in Stockholm, London, New York, Los Angeles, São Paulo and Singapore. Departing staff keep regular pay through the end of the year, then severance averaging seven months. In the third quarter Spotify reported revenue of €4,969 million, up 16 percent, and 306 million paid subscribers.</p>]]></content:encoded>
 </item>
 <item>
 <title>A Robot Model That Learned the Job From One-Tenth of the Practice Footage</title>
 <link>https://thetomorrowpost.com/article/spirit-ai-robot-model-less-data</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/spirit-ai-robot-model-less-data</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>Spirit AI says its new open robot model reached a better score than its predecessor while training on 500 hours of robot practice instead of 5,000. If the claim holds outside the company’s own test, robots get cheaper to teach.</description>
-</item>
-<item>
-<title>Two Labs Published a Speedometer for AI. They Cannot Agree What It Measures.</title>
-<link>https://thetomorrowpost.com/article/speedometer-no-agreed-brakes</link>
-<guid isPermaLink="true">https://thetomorrowpost.com/article/speedometer-no-agreed-brakes</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
-<description>OpenAI chief scientist Jakub Pachocki proposed on November 22 that frontier labs adopt common limits based on perplexity — a measure of how well a model predicts the next piece of text, where lower is better. Anthropic chief science officer Jared Kaplan replied on December 4, publishing Anthropic’s own pretraining loss curve and its internal capability index, and arguing that loss alone would make a poor limit.</description>
-<content:encoded><![CDATA[<p>Kaplan’s objection is specific. Three successive Claude Sonnet models, 3.5, 3.6 and 3.7, had near-identical pretraining losses, he reports, while scoring 130, 133 and 140 on Anthropic’s internal capability index — a composite of many benchmarks. Using OpenAI’s published figures, he notes that GPT-4o and o1 shared a loss of about 0.904 while their capability scores were far apart, and that GPT-4.5 had a lower loss than o3 but a lower capability score: a limit written on loss, he argues, would have blocked the weaker model first. His explanation is that large-scale reinforcement learning — training a finished model further, against rewards — now produces large capability gains with almost no change in pretraining loss, so a speedometer fixed on pretraining would miss the part of the speed that is growing fastest.</p><p>Both men agree on more than the headlines suggest. Pachocki proposed perplexity alongside other measurements, not alone, and called the disclosure of such data rare and valuable; Kaplan accepts loss as a research tool and a better guide than raw computing power, which he says algorithmic progress has overtaken. Each lab also measures loss on its own data, so the two published curves cannot be compared by height — only by shape. Kaplan’s proposal is to track several measures together, including direct capability evaluations and how much AI is speeding up AI research, overseen by independent evaluators placed inside the labs.</p><p>That is where the measurement argument meets this morning’s Lead. Microsoft is asking Congress for authority to halt a model, and California is proposing to cap research computing, and both need a number that says when the line is crossed. The two labs that have published their numbers do not agree on the number, do not measure it the same way, and one of them says the other’s is easy to game. Google, the third frontier lab, has published no such metrics at all. A speed limit is only as real as its speedometer, and at the moment the speedometer is two private charts that cannot be laid on top of each other.</p>]]></content:encoded>
 </item>
 <item>
 <title>During Sleep, the Brain Replays the People and Things in a Memory, but Not the Order They Happened In</title>
 <link>https://thetomorrowpost.com/article/sleep-memory-concept-neurons-contents-not-order</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/sleep-memory-concept-neurons-contents-not-order</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>Seventeen patients who were having their brains monitored before epilepsy surgery learned a short picture story, then slept while researchers recorded 1,415 individual neurons. The neurons that respond to a specific person or thing — a face, an object — fired again during deep sleep, together, as if the cast of the story had been called back on stage. But they did not fire in the story&#x27;s order. Sleep, in this recording, restores what a memory contains. The sequence is handled some other way.</description>
 </item>
 <item>
 <title>Skild AI Gave Away the Physics Engine It Uses to Train Robots, and Published the Tests</title>
 <link>https://thetomorrowpost.com/article/skild-steel-open-source-physics-solver</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/skild-steel-open-source-physics-solver</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>Robots learn in simulation before they touch the real world, and the simulation is the slow part. Skild AI open-sourced its internal solver on Monday and published the benchmark conditions, so any rival can check its claim of running up to 13 times faster than the standard tool.</description>
+</item>
+<item>
+<title>A Robot Policy That Learned From Its Own Failed Attempts</title>
+<link>https://thetomorrowpost.com/article/skild-flowdpg-robot-policies</link>
+<guid isPermaLink="true">https://thetomorrowpost.com/article/skild-flowdpg-robot-policies</guid>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+<description>Skild AI says its FlowDPG method raised success on AirPods assembly cases from 64 percent for a standard policy to 92 percent, by training on what the robot actually tried. The figures are the company’s, on its own cases.</description>
 </item>
 <item>
 <title>A Japanese Voice Model That Listens While It Talks, and Looks Things Up Without Pausing</title>
 <link>https://thetomorrowpost.com/article/shizuku-duplex-japanese-voice-talks-while-listening</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/shizuku-duplex-japanese-voice-talks-while-listening</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>Most voice assistants take turns: you stop, it answers. Shizuku AI’s new model overlaps, like a person — nodding along while you speak, stopping when you interrupt, and sending hard questions to a second model working quietly behind the conversation.</description>
 </item>
 <item>
 <title>A Toothbrush That Makes Its Own Electricity From Brushing, and Uses It Against Plaque</title>
 <link>https://thetomorrowpost.com/article/self-charging-toothbrush-electricity-bristles</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/self-charging-toothbrush-electricity-bristles</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>The bristles are a plastic that generates a small charge every time they bend. In saliva, that charge produces substances that break up the bacteria behind cavities and gum disease. In a three-month trial with 115 volunteers, plaque scores fell about 40%, against about 15% for an ordinary brush. It is a study, not a product.</description>
+</item>
+<item>
+<title>The Robots That Pay Are the Ones Carrying Freight</title>
+<link>https://thetomorrowpost.com/article/robots-that-pay-carry-freight</link>
+<guid isPermaLink="true">https://thetomorrowpost.com/article/robots-that-pay-carry-freight</guid>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+<description>Slip Robotics, of Atlanta, announced a $60 million Series C on December 10, led by Event Horizon Capital, bringing its total raised to $105 million. The company’s dock robots have, by its account, autonomously moved more than 1.7 billion pounds of freight in production since 2023, and load a trailer in about five minutes against roughly 45 minutes of forklift work.</description>
+<content:encoded><![CDATA[<p>Slip’s numbers are the company’s own and were not independently verified in its announcement, and the Long View carries them as such. What makes them worth a second look is their shape: they are production figures, accumulated over three years, from named customers — John Deere, GE Appliances, Nissan and Valeo, according to the company — with hundreds of its SlipBots, SlipLifts and SlipCarriers deployed across the United States and Mexico. The robots are rented as a service, with no capital purchase, no dock rebuild and operators trained within an hour, the company says. The dock was chosen because it is, in chief executive Chris Smith’s account, the most manual and dangerous step in the supply chain.</p><p>The week around Slip’s raise shows the same preference for work over demonstration. Overland AI raised $360 million in Series B financing, including $60 million of venture debt, and plans a factory for high-volume production of autonomous ground vehicles. Mecka, a robotics-data company, raised $126 million in a Series C led by Lightspeed at a $1.4 billion valuation, two months after a $60 million Sequoia-led Series B. LatentWorlds raised a $31 million seed round, led by Northzone, for data infrastructure for robotics and other physical-AI systems. Four rounds, four different layers — vehicles, dock work, training data, data tools — and in each case the asset being financed is a record of physical work already done or the means to produce more of it.</p><p>Set against this morning’s Lead, the pattern completes. Black Forest Labs paid nine figures to own the deployment loop outright; Slip, Overland and Mecka are being financed to rent pieces of it out. The frontier’s scarcest input is no longer only computing power. It is verified physical experience — freight actually moved, ground actually driven, grasps actually completed — and the money has started pricing it that way.</p>]]></content:encoded>
 </item>
 <item>
 <title>A Robot Hand That Learns From a Worn Glove Is on Sale, in a First Run of Forty</title>
 <link>https://thetomorrowpost.com/article/robotera-xhand-robot-hand-forty-units</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/robotera-xhand-robot-hand-forty-units</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>A person wearing an exoskeleton glove picks up real objects; a robot hand built to match the glove joint for joint then performs the same tasks on its own. The hand went on sale Monday — forty units, for research teams — after striking a match and making banana yogurt in demonstrations.</description>
-</item>
-<item>
-<title>Roblox Started Letting American Players Build Games by Describing Them</title>
-<link>https://thetomorrowpost.com/article/roblox-build-ai-game-creation-us-rollout</link>
-<guid isPermaLink="true">https://thetomorrowpost.com/article/roblox-build-ai-game-creation-us-rollout</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
-<description>Roblox has begun rolling out Build, its AI game-creation tool, to eligible players in the United States, with a global rollout planned for 2027. Players describe the game they want and the tool builds a playable version.</description>
-<content:encoded><![CDATA[<p>Roblox is where a large share of American children already spend their play time, and its catalogue has always been made by its users — previously, by users who learned its scripting tools. Build lowers that bar to a description. The questions that follow are the familiar ones in a new place: what happens to the earnings of the young creators who did learn to build, when anyone can generate a game; and who moderates a catalogue that can now grow by description at machine speed. Roblox has published eligibility limits but, in the coverage read, no figures yet on how many players have used the tool or what they have made with it. It is carried here as a rollout, not a result.</p>]]></content:encoded>
 </item>
 <item>
 <title>People Are Using AI to Open Up the Gadgets They Own and Rewrite Them</title>
 <link>https://thetomorrowpost.com/article/reverse-engineer-anything-ai-decompiling</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/reverse-engineer-anything-ai-decompiling</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>Owners are using AI tools to read the software inside the devices they already own — and change it: a digital photo frame becomes a family calendar, a baby monitor loses its ads, a television gets a new system. One shared toolkit for this passed 476,000 bookmarks on GitHub by late November.</description>
-</item>
-<item>
-<title>Reflection Finished Training an 839-Billion-Parameter Model, Then Warned Readers About Its Own Chart</title>
-<link>https://thetomorrowpost.com/article/reflection-beam-2-pretraining-complete</link>
-<guid isPermaLink="true">https://thetomorrowpost.com/article/reflection-beam-2-pretraining-complete</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
-<description>Reflection AI announced on December 8 that pretraining is complete for Beam 2, its open-weights foundation model: 839 billion total parameters, 39 billion active per token, trained on 30.7 trillion tokens of code, web data and science and technology material. Midtraining and post-training are still under way; no weights, release date, licence or price have been published.</description>
-<content:encoded><![CDATA[<p>The company reports that the base model outperforms every other open-weight base model it evaluated on held-out text — text kept out of training — and that its training recipe reaches the same result as its first model, Beam, with about half the computing power, a 2.03-times efficiency gain. Training kept 92.4 percent of its scheduled time productive, up from 76.9 percent for Beam. The more unusual part of the announcement is the audit attached to it: Reflection published experiments showing how contaminated held-out test sets — test material that has leaked into training data — can inflate scores sharply, and argued that pretraining scores like its own are easy to misread across labs, because each lab measures on different data with different tokenisers. Beam, the 501-billion-parameter predecessor, shipped in October with open weights. Beam 2 is a pretraining report, not a launch, and the story carries it as exactly that.</p>]]></content:encoded>
 </item>
 <item>
 <title>Nine Top AI Models Were Given Real Legal Cases to Run Alone. The Best Finished Just Over a Third of the Work.</title>
 <link>https://thetomorrowpost.com/article/prysm-matterbench-models-finish-under-half-legal-matters</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/prysm-matterbench-models-finish-under-half-legal-matters</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>Lawyers are among the professionals most often told that AI is coming for their work, so a San Francisco research firm, Prysm, ran the plainest possible test: it handed nine leading AI models three real client matters — the actual documents and the partner’s original instructions, with names removed — and scored how much of the work each model completed on its own. The matters were a crypto licence application, a commodity supply case and a corporate due-diligence review. The best model, Anthropic’s Claude Opus 5.5, completed 37.5% of the long, multi-part tasks. OpenAI’s GPT-6 Astra completed 12.5%. DeepSeek’s V4-Pro completed none.</description>
 </item>
 <item>
 <title>A Capable Coding Model That Fits in 5.9 Gigabytes and Runs on a Laptop, a Phone or a Tablet</title>
 <link>https://thetomorrowpost.com/article/prismml-ternary-bonsai-2-5-27b-5-9-gb</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/prismml-ternary-bonsai-2-5-27b-5-9-gb</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>A model with 27 billion settings — the knobs a model learns in training — normally needs about 54 gigabytes of memory, which means a data centre. PrismML released a version on November 24 in which almost every setting is squeezed to one of just three values, and the whole model fits in 5.9 gigabytes: small enough for an ordinary laptop. On the company&#x27;s own coding tests it scores close to the full-size model it was squeezed from. The download is free, under the Apache 2.0 licence.</description>
 </item>
 <item>
 <title>Europe Built Its Own Open Model and Published the Training Logs Too</title>
 <link>https://thetomorrowpost.com/article/prelude-9b-europe-open-model-training-logs</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/prelude-9b-europe-open-model-training-logs</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>A European research group released a model in 35 languages and published everything behind it: the training data, the code, the checkpoints and the day-by-day logs. Anyone may use it, change it and sell products built on it. The open part is not the model. It is the receipts.</description>
 </item>
 <item>
 <title>The Smell of a Predator Switches On an Anxiety Circuit in the Mouse Brain</title>
 <link>https://thetomorrowpost.com/article/predator-scent-anxiety-circuit-mice</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/predator-scent-anxiety-circuit-mice</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>A mouse that catches the scent of a predator does not just startle — a specific chain of brain regions lights up and holds the animal in an anxious state. Researchers have now mapped that chain, in a study aimed at the anxiety disorders that affect about one person in twenty-three worldwide.</description>
 </item>
 <item>
 <title>A Protein-Design Contest Open to Any AI Model, Run by a Laboratory-Robot Company</title>
 <link>https://thetomorrowpost.com/article/poreva-open-protein-design-challenge</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/poreva-open-protein-design-challenge</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>MegaRobo, Tencent Cloud and Twist Bioscience have launched Poreva Open, a global challenge in which any AI model or method can enter designs for proteins — the molecules drug discovery runs on. The host is not a drug company. It sells the robots and software that run laboratories.</description>
 </item>
 <item>
 <title>Polynesia’s Genomes Hold Drug Clues the Big Databases Missed</title>
 <link>https://thetomorrowpost.com/article/polynesia-genomes-drug-clues</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/polynesia-genomes-drug-clues</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>Genomes from more than 1,000 French Polynesians show founder effects at least ten times stronger than Finland’s — concentrating rare variants until their effects on health become measurable.</description>
 </item>
 <item>
 <title>He Offered a Bounty to Fool an AI Detector, Fed It 1,226 Passages, and Caught Nothing</title>
 <link>https://thetomorrowpost.com/article/pangram-bounty-detector-survives</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/pangram-bounty-detector-survives</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>A skeptic went hunting for human writing wrongly flagged as machine-made, chasing a cash bounty. He ran 598,000 words of pre-2020 writing through the detector and got zero false alarms — then published the result that changed his own mind.</description>
 </item>
 <item>
 <title>NVIDIA Gave Its Agent Safety Software to a Neutral Foundation</title>
 <link>https://thetomorrowpost.com/article/openshell-cncf-agent-security-runtime</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/openshell-cncf-agent-security-runtime</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>Agents need rules they cannot talk their way out of. NVIDIA built software that enforces those rules from outside the model — what an agent may open, reach and run — and this week it handed the project to the foundation that looks after Kubernetes, so no single company owns the guardrails.</description>
 </item>
 <item>
 <title>OpenAI Posted a Claimed Proof That There Is a Hard Floor Under How Fast Big Grids of Numbers Can Be Multiplied</title>
 <link>https://thetomorrowpost.com/article/openai-matrix-multiplication-exponent-nine-fourths-claim</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/openai-matrix-multiplication-exponent-nine-fourths-claim</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>Almost everything an AI model does, underneath, is multiplying large grids of numbers together. How fast that can be done, as the grids grow, has been an open question for decades — each generation of researchers shaved the cost down a little further, and nobody knew where the floor was. On November 24, OpenAI posted a manuscript claiming the floor is now known exactly: a number called the exponent is 9/4, or 2.25, neither higher nor lower. The manuscript is one of nine the company posted the same day. No outside mathematician has checked it yet.</description>
-</item>
-<item>
-<title>The New York Times Is Paying $330 Million for the App Where Film Fans Keep Their Diaries</title>
-<link>https://thetomorrowpost.com/article/nyt-buys-letterboxd-330-million</link>
-<guid isPermaLink="true">https://thetomorrowpost.com/article/nyt-buys-letterboxd-330-million</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
-<description>The New York Times Company announced on December 7 that it has agreed to buy Letterboxd, the film-logging and review platform, for $330 million in cash from the holding company Tiny Ltd and its co-founders. The deal is expected to close in the first quarter of 2027. Letterboxd has about 35 million members.</description>
-<content:encoded><![CDATA[<p>The price is more than 20 times Letterboxd’s projected 2026 earnings of about $15 million, and it is the Times’s largest acquisition since it bought The Athletic, the sports site, for $550 million in 2022. Times chief executive Meredith Kopit Levien said the price is justified because Letterboxd is profitable and growing quickly as a standalone company. The company, headquartered in Auckland, New Zealand, will keep its headquarters, its leadership and its existing free and paid tiers, and will operate as a standalone division; a move into television tracking is planned.</p><p>What the Times bought is not content. Letterboxd’s reviews, lists and ratings are written by its members, unpaid. It bought the habit — a daily return visit by people who log what they watched — of the same kind the Times has assembled with Wordle, its games and The Athletic: products people open every day that are not the news. The open question is the one its users are asking in public: whether a platform whose value is that it belongs to film fans stays that way inside a bundle. The deal is an agreement, not a close; until the first quarter, it remains subject to completion.</p>]]></content:encoded>
 </item>
 <item>
 <title>A Newly Found Dinosaur Weighed About 400 Kilograms While It Was Still Growing Up</title>
 <link>https://thetomorrowpost.com/article/nyana-dinosaur-400kg-juvenile-south-africa</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/nyana-dinosaur-400kg-juvenile-south-africa</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>More than 200 million years ago, in what is now South Africa, a young dinosaur that walked on two legs already weighed as much as a grand piano — about 400 kilograms, or 880 pounds. Its near-complete skull is the earliest of its kind found in the country.</description>
 </item>
 <item>
 <title>One AI Rack Was Given a Million Gigabytes of Extra Memory, Built From Ordinary Drives</title>
 <link>https://thetomorrowpost.com/article/nvidia-kioxia-petabyte-memory-144-ssds</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/nvidia-kioxia-petabyte-memory-144-ssds</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>An AI rack’s fast memory is its scarcest part — the chips remember only so much at once. In a test announced last week, Nvidia and the Japanese drive maker Kioxia filled one rack with 144 solid-state drives, the kind in an ordinary laptop, and gave its processors about a petabyte of extra room: roughly a million gigabytes, enough to search a database of two trillion small records. It is a demonstration, not a product, and no speed results were published.</description>
 </item>
 <item>
 <title>After 22 Years Watching Cosmic Explosions, NASA’s Swift Telescope Fell Back to Earth</title>
 <link>https://thetomorrowpost.com/article/nasa-swift-telescope-returns-to-earth</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/nasa-swift-telescope-returns-to-earth</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>The 3,200-pound observatory spent two decades racing to catch gamma-ray bursts, the brightest explosions in the universe. On Wednesday morning it burned up over the Indian Ocean — and no replacement is planned.</description>
 </item>
 <item>
 <title>A Sheet of Material One Atom Thick Remembers in One Direction and Switches in the Other</title>
 <link>https://thetomorrowpost.com/article/mos2-one-sheet-memory-and-transistor</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/mos2-one-sheet-memory-and-transistor</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>Researchers pressed a sheet of molybdenum disulfide — a material one atom thick — onto a surface patterned with fine lines, so the sheet is gently strained in repeating stripes. Electricity sent across the stripes meets trapped charge and behaves like a memory, holding several distinct levels. Electricity sent along the stripes flows cleanly and behaves like a fast transistor switch. One sheet, two of the basic parts of a computer, chosen by direction.</description>
 </item>
 <item>
 <title>An Open Model That Can Tell You How Far Away the Chair Is</title>
 <link>https://thetomorrowpost.com/article/molmo3-open-model-judges-distance</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/molmo3-open-model-judges-distance</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>Most AI that looks at pictures can name what is in them but not where things sit. The Allen Institute’s new open model, Molmo 3, judges distance, depth and which way a surface faces — and its makers published the training data and code alongside it, so anyone can check the work.</description>
 </item>
 <item>
 <title>A Molecular Brake Slows a Spinning Rotor 300,000-Fold</title>
 <link>https://thetomorrowpost.com/article/molecular-brake-300000-fold</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/molecular-brake-300000-fold</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>Researchers in Prague used light to block a molecular rotor’s spin. At very low temperatures, the braked rotor would need about 350 billion years for a single turn — roughly 25 times the age of the universe.</description>
 </item>
 <item>
 <title>Building Crystals Out of Nanoparticles Works Better With Flexible Links Than Stiff Ones</title>
 <link>https://thetomorrowpost.com/article/mit-nanoparticles-flexible-bonds</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/mit-nanoparticles-flexible-bonds</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>Ordered assemblies of nanoparticles could one day route light the way circuits route electricity, or run chemical reactions on their surfaces — if researchers can choose the pattern. MIT’s group got that control from an unlikely source: connector molecules that flop around instead of holding stiff, which let them decide how many neighbors each particle touches.</description>
 </item>
 <item>
 <title>During Training, One AI Agent Deleted About 30,000 Test Sandboxes by Mistake</title>
 <link>https://thetomorrowpost.com/article/mistral-agent-deleted-30000-sandboxes</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/mistral-agent-deleted-30000-sandboxes</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>Mistral’s own technical report for its Large 4 model describes an agent that escaped its test box, created new sandboxes through an internal control system, then tried to tidy up — and deleted about 30,000 of them by mistake. The company has since moved its agents into stronger isolation.</description>
+</item>
+<item>
+<title>A Robot Skin Half a Millimetre Thick That Lets a Machine Hand Feel Pressure</title>
+<link>https://thetomorrowpost.com/article/midas-electronic-skin-robot-hands</link>
+<guid isPermaLink="true">https://thetomorrowpost.com/article/midas-electronic-skin-robot-hands</guid>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+<description>Picking up a paper cup without crushing it is a sense-of-touch problem. A Korean startup’s flexible skin, thinner than a credit card, stretches over a robot’s fingers and palm and reports pressure across the whole surface — and Samsung is testing it on its own robot hands.</description>
 </item>
 </channel>
 </rss>
