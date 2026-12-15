@@ -5,290 +5,289 @@
 <link>https://thetomorrowpost.com/</link>
 <description>A newspaper for the digital age. A daily paper on frontier tech — AI first — for investors, consumers, and casual technologists.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 14 Dec 2026 12:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0000</lastBuildDate>
 <item>
 <title>A Chinese Model Was Taught to Think by Running Its Own Brain Twice</title>
 <link>https://thetomorrowpost.com/article/zai-glm-5-4-looped-layers-think-twice</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/zai-glm-5-4-looped-layers-think-twice</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>Most AI models read a question once, layer by layer, and answer. Z.ai’s new GLM-5.4 runs its middle layers a second time before answering — thinking twice, in the plainest sense. On the company’s small test version, the second pass bought real gains on hard questions. The full model is not out yet, its weights are promised only after safety work, and one outside coding test took seven hours.</description>
 </item>
 <item>
 <title>A Long-Time Bitcoin Holder Sold 80 Percent of His Coins Over a Lock He Fears Will Break</title>
 <link>https://thetomorrowpost.com/article/willy-woo-sells-bitcoin-quantum-fears</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/willy-woo-sells-bitcoin-quantum-fears</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>Willy Woo, an analyst followed for years by bitcoin holders, said he had sold 80 percent of his own holdings, giving one reason: AI is speeding up the work that could one day break the maths bitcoin’s locks rest on. The price fell to its lowest since January 2024 the same week.</description>
-</item>
-<item>
-<title>WhatsApp Removes Rival AI Assistants Today in the United States and Most Markets</title>
-<link>https://thetomorrowpost.com/article/whatsapp-bars-rival-ai-assistants</link>
-<guid isPermaLink="true">https://thetomorrowpost.com/article/whatsapp-bars-rival-ai-assistants</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
-<description>From today, Monday, December 14, general-purpose AI assistants built by other companies are being removed from WhatsApp in the United States, India and most other markets, under a Meta rule that bars them from the WhatsApp Business API. Meta’s own assistant stays. Instinct, the best-known personal agent on the platform, stays only in Europe, Brazil and Turkey, where regulators acted against the ban.</description>
-<content:encoded><![CDATA[<p>Two things are established and one is not. Meta has confirmed the rule, in the same words to several outlets: “General purpose AI assistants are not permitted to use the WhatsApp Business API.” Meta’s stated reason is that the API exists to help businesses provide customer support and send relevant updates; a company whose product is an assistant anyone can ask anything fails that test. What Meta has not publicly confirmed is the date and the country list. Those come from Instinct, the personal-agent company founded by Noah Shinn, which said on December 10 that its service stops on WhatsApp today everywhere except Europe, Brazil and Turkey. A second agent company, Twin of Paris, says Meta gave it 30 days in early December to shut down on WhatsApp across most of the world — a deadline in early January, not today.</p><p>For users, the change is concrete. The assistant’s number in their WhatsApp chat list stops working; Instinct says memories, connected accounts and running tasks carry over to its other channels — a new Android app, an iOS app in early access, RCS texting in the United States, Signal and Telegram. Businesses using AI to answer their own customers are not the target, Meta says. Meta AI and Muse, Meta’s own agent inside WhatsApp, are unaffected. The exemptions map exactly onto the places where a regulator forced the door open, which is the part of this story that will outlast today’s cutoff: access to the world’s largest messaging app is now set, market by market, by competition authorities.</p>]]></content:encoded>
 </item>
 <item>
 <title>Voyager 1 Is Now a Full Day Away, at the Speed of Light</title>
 <link>https://thetomorrowpost.com/article/voyager-one-light-day-from-earth</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/voyager-one-light-day-from-earth</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>The probe left Earth in 1977. On Wednesday it passed one light-day — about 16.1 billion miles — which means its radio signal, travelling at the speed of light, now takes a full day to get home, and an answer takes two. NASA confirmed the distance on Thursday, from a signal that carried no data.</description>
 </item>
 <item>
 <title>A Two-Armed Robot That Sells for About the Price of a Small Car Has Shipped Nearly 1,000 Units</title>
 <link>https://thetomorrowpost.com/article/vlai-dual-arm-robots-19800-yuan-mass-production</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/vlai-dual-arm-robots-19800-yuan-mass-production</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>Most robot arms cost as much as a house deposit. A Shenzhen company, VLAI Robotics, sells a two-armed robot from 19,800 yuan — roughly $2,800 — and says nearly 1,000 of its robots have shipped within a year to hundreds of other robot companies. The figures are the company’s own, announced as it closed three early funding rounds in a row.</description>
 </item>
 <item>
 <title>A Memory for Pictures Let an AI Agent Beat First-Time Human Players at New Puzzle Games</title>
 <link>https://thetomorrowpost.com/article/vista-agent-remembers-every-picture</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/vista-agent-remembers-every-picture</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>Most AI agents forget each picture as soon as they have looked at it. A team at MIT built one that keeps every image and can search them later. On 25 puzzle games it had never seen, it finished all of them using about 57% fewer moves than people playing for the first time.</description>
 </item>
 <item>
 <title>Shaking a Plate Kept a Bubble Alive for Three Days</title>
 <link>https://thetomorrowpost.com/article/vibration-keeps-bubbles-alive-72-hours</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/vibration-keeps-bubbles-alive-72-hours</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>A bubble normally lives for seconds. A team of engineers who set out to get rid of bubbles from a process shook them instead — and the bubbles grew to ten times their expected size and stayed intact for up to 72 hours, more than 10,000 times longer than the same bubbles left still. Some burst only when the shaking stopped.</description>
 </item>
 <item>
 <title>An AI Agent Bought Nine Pizzas in Britain Without a Card, a Password or an Account Number</title>
 <link>https://thetomorrowpost.com/article/uk-first-cardless-ai-agent-pizza-purchase</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/uk-first-cardless-ai-agent-pizza-purchase</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>The order was nine mini margherita pizzas, and it was placed the way takeaway orders now begin: someone told an agent the occasion and what people could eat, and the agent suggested the flavours and the quantity. Then it did the part no British agent had done before. It paid — straight from the customer’s bank account, with no card, no card number, no password and no account details changing hands — and the pizzas were delivered to a real customer. The payment company TrueLayer says it is the first time an AI agent has paid a British retailer directly from a customer’s bank account for goods that were actually delivered.</description>
 </item>
 <item>
 <title>A Comedian Keeps Telling People the Hit Song in His Voice Is Not Him</title>
 <link>https://thetomorrowpost.com/article/theo-von-ai-song-smooth-off</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/theo-von-ai-song-smooth-off</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>Videos of an AI likeness of Theo Von singing a reggae song he never recorded have drawn millions of views, and one version reached a music download chart. Von has said on his own show, in plain words: this is not me, these are AIs.</description>
 </item>
 <item>
-<title>The First AI Rule at Work Will Be a Contract Clause</title>
-<link>https://thetomorrowpost.com/article/the-first-ai-rule-will-be-a-contract-clause</link>
-<guid isPermaLink="true">https://thetomorrowpost.com/article/the-first-ai-rule-will-be-a-contract-clause</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
-<description>The first working rule for AI at work will not come from a regulator. It will come from a contract clause about blame. California has already passed laws saying a licensed clinician must exercise independent judgment when AI informs care. A law like that is enforced in investigations, after harm. A contract clause is enforced on the next shift: it says whether a nurse may override a tool, whether she must be told when one is deployed, and whether she carries the liability when it is wrong. Kaiser can concede the first two cheaply. The third is the one worth watching on December 21.</description>
-<content:encoded><![CDATA[<p>The first working rule for AI at work will not come from a regulator. It will come from a contract clause about blame. California has already passed laws saying a licensed clinician must exercise independent judgment when AI informs care. A law like that is enforced in investigations, after harm. A contract clause is enforced on the next shift: it says whether a nurse may override a tool, whether she must be told when one is deployed, and whether she carries the liability when it is wrong. Kaiser can concede the first two cheaply. The third is the one worth watching on December 21.</p>]]></content:encoded>
-</item>
-<item>
-<title>Texas Data Centres Expect $212 Billion in Public Help. Few Say It Is Why They Came.</title>
-<link>https://thetomorrowpost.com/article/texas-data-center-tax-assistance-212-billion</link>
-<guid isPermaLink="true">https://thetomorrowpost.com/article/texas-data-center-tax-assistance-212-billion</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
-<description>A follow-up to this paper’s December 13 lead, with new figures from the same ERCOT report, reported by the Texas Tribune on December 13: developers of the 429 surveyed Texas data centres expect about $212 billion in public assistance over their projects’ lives, about $168 billion of it from the state sales-tax exemption. Only 16 percent of developers cited financial incentives as a reason for building in Texas.</description>
-<content:encoded><![CDATA[<p>The numbers sit awkwardly together, which is why they matter. Thirty-five percent of the surveyed developers expect to receive an incentive. Sixteen percent say incentives are a reason they chose Texas. The expected assistance — about $212 billion over the projects’ lives, roughly two-thirds of the state’s most recent two-year budget — is mostly not a cheque anyone voted on for data centres: about $168 billion is the state sales and use tax exemption for data-centre equipment, and about $44 billion is other, largely local, assistance. Only about a quarter of the expected total is approved or under an executed agreement so far. Hours before ERCOT released the report, the incoming Democratic lieutenant governor, Vikki Goodwin, who takes office on January 19, backed a Republican-authored bill to repeal the sales-tax exemption.</p><p>The industry’s counter-figures are also in the record. The Data Center Coalition, the sector’s largest trade group, says the planned investment — ERCOT’s survey totals about $4 trillion of planned spending — will far exceed the abatements and generate large local revenue. An Austin economist’s study, commissioned by a business think tank, puts local property-tax revenue from data centres operating or soon to operate at $5.1 billion in 2028. The same ERCOT report puts the human shape of the buildout in two numbers: about 598,000 peak construction jobs, drawn mostly from outside local communities, against about 74,000 permanent jobs across all 429 sites. Yesterday this paper reported that two-thirds of those sites have no customer. Today’s figures add the public side of the same ledger: the subsidy is large, mostly automatic, and — by the developers’ own answers — mostly not the reason they came.</p>]]></content:encoded>
+<title>The Index Will Buy What Insiders Sell. That Is Not a Verdict.</title>
+<link>https://thetomorrowpost.com/article/the-index-will-buy-that-is-not-a-verdict</link>
+<guid isPermaLink="true">https://thetomorrowpost.com/article/the-index-will-buy-that-is-not-a-verdict</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<description>A strong Anthropic price on December 21 will prove almost nothing. The buyers that day are index funds, and they buy because a rule tells them to, at whatever price the market sets. The sellers this week chose to hold shares in a private company for years; if they sell at the first opportunity, that is information. If the stock holds up while they can sell, that is information too. The first clean test comes on January 5, when another 303 million shares free up and no forced buyer is scheduled to meet them. Watch that date, not the index day.</description>
+<content:encoded><![CDATA[<p>A strong Anthropic price on December 21 will prove almost nothing. The buyers that day are index funds, and they buy because a rule tells them to, at whatever price the market sets. The sellers this week chose to hold shares in a private company for years; if they sell at the first opportunity, that is information. If the stock holds up while they can sell, that is information too. The first clean test comes on January 5, when another 303 million shares free up and no forced buyer is scheduled to meet them. Watch that date, not the index day.</p>]]></content:encoded>
 </item>
 <item>
 <title>Tencent’s New Hy4 Model Can Read Images and Operate a Computer</title>
 <link>https://thetomorrowpost.com/article/tencent-hy4-vision-computer-use</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/tencent-hy4-vision-computer-use</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>Tencent’s flagship model gained two abilities at once: it can read fine detail in images and charts, and it can work a computer through its screen and command line, including professional tools such as Blender and CAD software. Its weights are promised, not yet out.</description>
 </item>
 <item>
 <title>Your Private Network App Just Quietly Added a Second Lock, Against a Computer That Does Not Exist Yet</title>
 <link>https://thetomorrowpost.com/article/tailscale-post-quantum-key-exchange</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/tailscale-post-quantum-key-exchange</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>Tailscale, the app many small teams use to connect their computers privately, now adds a second, quantum-resistant step when its devices shake hands. Nothing changes on screen. The point is the recordings: traffic captured today should stay unreadable even if a future machine can break today’s locks.</description>
+</item>
+<item>
+<title>Streaming Will Out-Earn Pay TV This Year for the First Time</title>
+<link>https://thetomorrowpost.com/article/streaming-revenue-passes-pay-tv</link>
+<guid isPermaLink="true">https://thetomorrowpost.com/article/streaming-revenue-passes-pay-tv</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<description>Streaming services will generate more subscription revenue than pay television worldwide in 2026, for the first time, according to Ampere Analysis figures reported on December 14. Global streaming subscriptions passed two billion in the second quarter of 2026, six years after passing one billion.</description>
+<content:encoded><![CDATA[<p>The crossover is a revenue line, not an audience line — streaming passed pay TV in viewers years ago. What changed is the money: enough households now pay for enough subscriptions, at prices that have risen steadily, that the newer business takes in more subscription revenue than the cable and satellite bundle it replaced. Two billion subscriptions is not two billion people; it counts every service a household pays for, and the average paying household holds several. The same research roundup notes the contest has changed shape: growth now comes less from new subscribers than from advertising tiers and from taking viewing time from rival services.</p><p>Yesterday this paper reported the largest single prize in sport moving the same way: Netflix’s reported $3.5 billion-plus deal for the United States rights to the 2030 and 2034 World Cups, a tournament an antenna used to receive free. The Ampere figures are the background to that bid. A subscription business that now out-earns the old bundle can pay bundle-sized prices for the few events everyone still watches live — and each such event gives the remaining pay-TV households one fewer reason to keep the bundle. The crossover, once it happens, tends to accelerate itself.</p>]]></content:encoded>
 </item>
 <item>
 <title>A Fourth-Division Football Club Is Putting Game Controllers Into the Hands of 50 New Players</title>
 <link>https://thetomorrowpost.com/article/stevenage-specialeffect-adaptive-controllers-50</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/stevenage-specialeffect-adaptive-controllers-50</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>Stevenage FC, a small English football club, is funding 50 adapted game controllers for people whose disabilities keep them from holding a standard one. A specialist charity, SpecialEffect, fits each setup to the player. The club’s special shirt pays for it, and a games company matches the money.</description>
 </item>
 <item>
 <title>A Robot Model That Learned the Job From One-Tenth of the Practice Footage</title>
 <link>https://thetomorrowpost.com/article/spirit-ai-robot-model-less-data</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/spirit-ai-robot-model-less-data</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>Spirit AI says its new open robot model reached a better score than its predecessor while training on 500 hours of robot practice instead of 5,000. If the claim holds outside the company’s own test, robots get cheaper to teach.</description>
 </item>
 <item>
 <title>47 People Who Could Not Move a Toe Moved One When a Weak Current Was On</title>
 <link>https://thetomorrowpost.com/article/spinal-current-restores-movement</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/spinal-current-restores-movement</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>Forty-seven people with spinal injuries so severe that no test could find voluntary movement below the injury moved a hip, an ankle or a big toe on purpose — but only while a weak electrical current ran through an implant low in the spine. With the current off, none of them could.</description>
+</item>
+<item>
+<title>South Korea Switched On a Free AI Assistant for the Whole Country Today</title>
+<link>https://thetomorrowpost.com/article/south-korea-ai-for-all-launch</link>
+<guid isPermaLink="true">https://thetomorrowpost.com/article/south-korea-ai-for-all-launch</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<description>At 10 a.m. on Tuesday, December 15, three government-backed AI services opened to everyone in South Korea, free, built on domestic models by SK Telecom, Kakao and KT. One works by ordinary phone call or text message, with no app to install. The government has earmarked about 250 billion won — about $189 million — for the programme in its 2027 budget.</description>
+<content:encoded><![CDATA[<p>The design choice is the channels. SK Telecom’s A.ll answers a phone number: call or text it, verify who you are, approve the task, and the agent makes calls and reservations, pulls public certificates and books high-speed rail tickets. Kakao’s Dr. TalkTalk lives inside KakaoTalk, the messenger almost every Korean already has, and can flag government benefits a user qualifies for. KT’s EeumCube routes questions to specialist agents in seven areas — real estate, finance, education, welfare and public administration among them — and is reachable through the television as well as by phone and app. The models underneath are Korean: SK Telecom’s A.X K2, Kakao’s Kanana, LG AI Research’s EXAONE and others from the KT consortium.</p><p>The stated aims are two: close a domestic digital divide — a phone call is a lower barrier than a new app — and reduce reliance on foreign AI services such as ChatGPT. Experts cited by Reuters said the nationwide scope, and the use of only domestic models, appear to be unique. The test starts immediately and it is a public one: from December 15 to December 30 the ministry collects citizens’ feedback on accuracy, bias, safety and usefulness, and future funding for each consortium will depend in part on user numbers and satisfaction. What to watch is not the launch. It is whether people keep calling after the first week, and what the feedback says about a government service whose mistakes arrive in the voice of the state.</p>]]></content:encoded>
 </item>
 <item>
 <title>During Sleep, the Brain Replays the People and Things in a Memory, but Not the Order They Happened In</title>
 <link>https://thetomorrowpost.com/article/sleep-memory-concept-neurons-contents-not-order</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/sleep-memory-concept-neurons-contents-not-order</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>Seventeen patients who were having their brains monitored before epilepsy surgery learned a short picture story, then slept while researchers recorded 1,415 individual neurons. The neurons that respond to a specific person or thing — a face, an object — fired again during deep sleep, together, as if the cast of the story had been called back on stage. But they did not fire in the story&#x27;s order. Sleep, in this recording, restores what a memory contains. The sequence is handled some other way.</description>
 </item>
 <item>
 <title>Skild AI Gave Away the Physics Engine It Uses to Train Robots, and Published the Tests</title>
 <link>https://thetomorrowpost.com/article/skild-steel-open-source-physics-solver</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/skild-steel-open-source-physics-solver</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>Robots learn in simulation before they touch the real world, and the simulation is the slow part. Skild AI open-sourced its internal solver on Monday and published the benchmark conditions, so any rival can check its claim of running up to 13 times faster than the standard tool.</description>
 </item>
 <item>
 <title>A Robot Policy That Learned From Its Own Failed Attempts</title>
 <link>https://thetomorrowpost.com/article/skild-flowdpg-robot-policies</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/skild-flowdpg-robot-policies</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>Skild AI says its FlowDPG method raised success on AirPods assembly cases from 64 percent for a standard policy to 92 percent, by training on what the robot actually tried. The figures are the company’s, on its own cases.</description>
 </item>
 <item>
 <title>A Japanese Voice Model That Listens While It Talks, and Looks Things Up Without Pausing</title>
 <link>https://thetomorrowpost.com/article/shizuku-duplex-japanese-voice-talks-while-listening</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/shizuku-duplex-japanese-voice-talks-while-listening</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>Most voice assistants take turns: you stop, it answers. Shizuku AI’s new model overlaps, like a person — nodding along while you speak, stopping when you interrupt, and sending hard questions to a second model working quietly behind the conversation.</description>
 </item>
 <item>
 <title>A Toothbrush That Makes Its Own Electricity From Brushing, and Uses It Against Plaque</title>
 <link>https://thetomorrowpost.com/article/self-charging-toothbrush-electricity-bristles</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/self-charging-toothbrush-electricity-bristles</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>The bristles are a plastic that generates a small charge every time they bend. In saliva, that charge produces substances that break up the bacteria behind cavities and gum disease. In a three-month trial with 115 volunteers, plaque scores fell about 40%, against about 15% for an ordinary brush. It is a study, not a product.</description>
 </item>
 <item>
 <title>A Delivery Robot That Says the Trip Should Cost 20 Cents</title>
 <link>https://thetomorrowpost.com/article/roobot-20-cent-delivery</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/roobot-20-cent-delivery</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>A Zoox co-founder’s new robot rolls inside the restaurant, climbs the curb, then drives up to 25 miles an hour to your door. The company is targeting 20 cents a delivery and no fee for customers. It currently works at one San Francisco café.</description>
 </item>
 <item>
 <title>A Robot Hand That Learns From a Worn Glove Is on Sale, in a First Run of Forty</title>
 <link>https://thetomorrowpost.com/article/robotera-xhand-robot-hand-forty-units</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/robotera-xhand-robot-hand-forty-units</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>A person wearing an exoskeleton glove picks up real objects; a robot hand built to match the glove joint for joint then performs the same tasks on its own. The hand went on sale Monday — forty units, for research teams — after striking a match and making banana yogurt in demonstrations.</description>
 </item>
 <item>
 <title>A Computer Checked the Proof. Whether It Proves the Famous Claim Is a Human Question.</title>
 <link>https://thetomorrowpost.com/article/riemann-hypothesis-proof-claim</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/riemann-hypothesis-proof-claim</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>For 167 years, a question about the pattern of prime numbers has resisted every mathematician who tried it. On December 12, OpenAI posted a 145-page claim, written by an unnamed internal model, to have settled a broader version of it — and two outside mathematicians re-ran the formal computer proof on their own machines. Every check passed.</description>
 </item>
 <item>
 <title>People Are Using AI to Open Up the Gadgets They Own and Rewrite Them</title>
 <link>https://thetomorrowpost.com/article/reverse-engineer-anything-ai-decompiling</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/reverse-engineer-anything-ai-decompiling</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>Owners are using AI tools to read the software inside the devices they already own — and change it: a digital photo frame becomes a family calendar, a baby monitor loses its ads, a television gets a new system. One shared toolkit for this passed 476,000 bookmarks on GitHub by late November.</description>
-</item>
-<item>
-<title>A Case of Tomatoes Went From $25 to $69. His Customers Think He Raised the Price.</title>
-<link>https://thetomorrowpost.com/article/restaurant-tomato-case-costs</link>
-<guid isPermaLink="true">https://thetomorrowpost.com/article/restaurant-tomato-case-costs</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
-<description>Ryan Van Tuyl opened Burt’s Burgers in Huntington Beach, California in 2025. In a post reported on December 12, he set out his supplier prices: a case of Roma tomatoes that cost $25 when he opened now costs $69; a case of Yukon Gold potatoes has gone from $20 to $47; waffle fries from $38 to $48. The figures are one owner’s account, and a national poll published December 8 points the same way.</description>
-<content:encoded><![CDATA[<p>Van Tuyl’s workaround shows how thin the margin for manoeuvre is. He buys tomatoes through a fellow restaurateur’s distributor — $40 a case at first, recently $60. His sentence for the whole situation is the one customers and owners would each read differently: customers are angry at restaurants for expensive food, while restaurateurs are mostly eating the rising costs. The same report that carried his post counted at least 301 restaurant closures in Los Angeles between January and November 2026.</p><p>The broader numbers, from Small Business Majority’s poll of its network published on December 8, are consistent with one kitchen’s arithmetic. Seventy-nine percent of small businesses in the poll said their expenses had risen over the past three months — the highest share since the survey began in early 2025. Ninety-three percent said the cost of raw goods had affected them. Sixty-five percent had raised their prices, while 51 percent reported revenue falling over the same period. Food and retail businesses were among the hardest hit in the holiday season: 61 percent ordered less inventory and 46 percent cut seasonal hiring. A poll of one network is not the whole economy. But the tomato case is not an anecdote against the data; it is the data, at the scale of a prep counter.</p>]]></content:encoded>
 </item>
 <item>
 <title>Nine Top AI Models Were Given Real Legal Cases to Run Alone. The Best Finished Just Over a Third of the Work.</title>
 <link>https://thetomorrowpost.com/article/prysm-matterbench-models-finish-under-half-legal-matters</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/prysm-matterbench-models-finish-under-half-legal-matters</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>Lawyers are among the professionals most often told that AI is coming for their work, so a San Francisco research firm, Prysm, ran the plainest possible test: it handed nine leading AI models three real client matters — the actual documents and the partner’s original instructions, with names removed — and scored how much of the work each model completed on its own. The matters were a crypto licence application, a commodity supply case and a corporate due-diligence review. The best model, Anthropic’s Claude Opus 5.5, completed 37.5% of the long, multi-part tasks. OpenAI’s GPT-6 Astra completed 12.5%. DeepSeek’s V4-Pro completed none.</description>
 </item>
 <item>
 <title>A Capable Coding Model That Fits in 5.9 Gigabytes and Runs on a Laptop, a Phone or a Tablet</title>
 <link>https://thetomorrowpost.com/article/prismml-ternary-bonsai-2-5-27b-5-9-gb</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/prismml-ternary-bonsai-2-5-27b-5-9-gb</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>A model with 27 billion settings — the knobs a model learns in training — normally needs about 54 gigabytes of memory, which means a data centre. PrismML released a version on November 24 in which almost every setting is squeezed to one of just three values, and the whole model fits in 5.9 gigabytes: small enough for an ordinary laptop. On the company&#x27;s own coding tests it scores close to the full-size model it was squeezed from. The download is free, under the Apache 2.0 licence.</description>
 </item>
 <item>
 <title>Europe Built Its Own Open Model and Published the Training Logs Too</title>
 <link>https://thetomorrowpost.com/article/prelude-9b-europe-open-model-training-logs</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/prelude-9b-europe-open-model-training-logs</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>A European research group released a model in 35 languages and published everything behind it: the training data, the code, the checkpoints and the day-by-day logs. Anyone may use it, change it and sell products built on it. The open part is not the model. It is the receipts.</description>
 </item>
 <item>
 <title>The Smell of a Predator Switches On an Anxiety Circuit in the Mouse Brain</title>
 <link>https://thetomorrowpost.com/article/predator-scent-anxiety-circuit-mice</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/predator-scent-anxiety-circuit-mice</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>A mouse that catches the scent of a predator does not just startle — a specific chain of brain regions lights up and holds the animal in an anxious state. Researchers have now mapped that chain, in a study aimed at the anxiety disorders that affect about one person in twenty-three worldwide.</description>
 </item>
 <item>
 <title>A Protein-Design Contest Open to Any AI Model, Run by a Laboratory-Robot Company</title>
 <link>https://thetomorrowpost.com/article/poreva-open-protein-design-challenge</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/poreva-open-protein-design-challenge</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>MegaRobo, Tencent Cloud and Twist Bioscience have launched Poreva Open, a global challenge in which any AI model or method can enter designs for proteins — the molecules drug discovery runs on. The host is not a drug company. It sells the robots and software that run laboratories.</description>
 </item>
 <item>
 <title>Polynesia’s Genomes Hold Drug Clues the Big Databases Missed</title>
 <link>https://thetomorrowpost.com/article/polynesia-genomes-drug-clues</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/polynesia-genomes-drug-clues</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>Genomes from more than 1,000 French Polynesians show founder effects at least ten times stronger than Finland’s — concentrating rare variants until their effects on health become measurable.</description>
+</item>
+<item>
+<title>A Robot Finger Taps the Phone, So the App Cannot Tell</title>
+<link>https://thetomorrowpost.com/article/physiclaw-robot-finger-taps-phone</link>
+<guid isPermaLink="true">https://thetomorrowpost.com/article/physiclaw-robot-finger-taps-phone</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<description>Some apps refuse to work with AI agents, and some phones lock them out. A small open-source project launched on December 14 takes the direct route: a robot arm watches the phone through a camera and taps and swipes the screen with a stylus, exactly as a finger would. Nothing is installed on the phone, and the phone is never told.</description>
+</item>
+<item>
+<title>Perplexity Closed a Round at $35 Billion and Published Ratios Instead of Revenue</title>
+<link>https://thetomorrowpost.com/article/perplexity-35-billion-nvidia-round</link>
+<guid isPermaLink="true">https://thetomorrowpost.com/article/perplexity-35-billion-nvidia-round</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<description>Perplexity’s chief executive, Aravind Srinivas, said on December 14 that the company recently closed a funding round at a $35 billion valuation with substantial backing from Nvidia. He did not disclose the size of the round, Nvidia’s stake, or the other investors. His last known round, in September 2025, raised $200 million at a $20 billion valuation.</description>
+<content:encoded><![CDATA[<p>What Srinivas published was a year-end update, and the business figures in it are ratios. Revenue is up 4.5 times year over year. Cash burn is down 47 percent. Gross margins are up 19 percentage points. More than half of revenue is now usage-based — customers pay per task rather than per seat — and enterprise customers account for 48 percent of revenue, including 52 of the Fortune 100. The company says it processed more than one quadrillion tokens this year, 74 percent of them agent tasks in its Computer and Teammates products. Perplexity is private and publishes no audited accounts, so every one of those numbers is the company’s own, and none of them is a revenue figure in dollars.</p><p>The substance under the valuation is a change of product. Perplexity built its name answering questions with sources. The update describes a company whose growth now comes from agents doing work inside enterprises — and whose largest backer is also its supplier and a customer. Nvidia’s models help route Perplexity’s search queries; Nvidia made Perplexity Computer available to its own staff worldwide this month after a pilot of more than two million sessions; Perplexity contributes to Nvidia’s Nemotron open models. That three-way tie is the pattern this paper has tracked all autumn in the larger labs’ financing. Here it appears at the scale of a search startup: the chipmaker funds the customer, the customer runs on the chips, and the valuation — up 75 percent in fifteen months — is set in a round whose size nobody disclosed.</p>]]></content:encoded>
 </item>
 <item>
 <title>He Offered a Bounty to Fool an AI Detector, Fed It 1,226 Passages, and Caught Nothing</title>
 <link>https://thetomorrowpost.com/article/pangram-bounty-detector-survives</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/pangram-bounty-detector-survives</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>A skeptic went hunting for human writing wrongly flagged as machine-made, chasing a cash bounty. He ran 598,000 words of pre-2020 writing through the detector and got zero false alarms — then published the result that changed his own mind.</description>
 </item>
 <item>
 <title>NVIDIA Gave Its Agent Safety Software to a Neutral Foundation</title>
 <link>https://thetomorrowpost.com/article/openshell-cncf-agent-security-runtime</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/openshell-cncf-agent-security-runtime</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>Agents need rules they cannot talk their way out of. NVIDIA built software that enforces those rules from outside the model — what an agent may open, reach and run — and this week it handed the project to the foundation that looks after Kubernetes, so no single company owns the guardrails.</description>
 </item>
 <item>
 <title>OpenAI Posted a Claimed Proof That There Is a Hard Floor Under How Fast Big Grids of Numbers Can Be Multiplied</title>
 <link>https://thetomorrowpost.com/article/openai-matrix-multiplication-exponent-nine-fourths-claim</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/openai-matrix-multiplication-exponent-nine-fourths-claim</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>Almost everything an AI model does, underneath, is multiplying large grids of numbers together. How fast that can be done, as the grids grow, has been an open question for decades — each generation of researchers shaved the cost down a little further, and nobody knew where the floor was. On November 24, OpenAI posted a manuscript claiming the floor is now known exactly: a number called the exponent is 9/4, or 2.25, neither higher nor lower. The manuscript is one of nine the company posted the same day. No outside mathematician has checked it yet.</description>
 </item>
 <item>
 <title>A Newly Found Dinosaur Weighed About 400 Kilograms While It Was Still Growing Up</title>
 <link>https://thetomorrowpost.com/article/nyana-dinosaur-400kg-juvenile-south-africa</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/nyana-dinosaur-400kg-juvenile-south-africa</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>More than 200 million years ago, in what is now South Africa, a young dinosaur that walked on two legs already weighed as much as a grand piano — about 400 kilograms, or 880 pounds. Its near-complete skull is the earliest of its kind found in the country.</description>
 </item>
 <item>
 <title>One AI Rack Was Given a Million Gigabytes of Extra Memory, Built From Ordinary Drives</title>
 <link>https://thetomorrowpost.com/article/nvidia-kioxia-petabyte-memory-144-ssds</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/nvidia-kioxia-petabyte-memory-144-ssds</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>An AI rack’s fast memory is its scarcest part — the chips remember only so much at once. In a test announced last week, Nvidia and the Japanese drive maker Kioxia filled one rack with 144 solid-state drives, the kind in an ordinary laptop, and gave its processors about a petabyte of extra room: roughly a million gigabytes, enough to search a database of two trillion small records. It is a demonstration, not a product, and no speed results were published.</description>
-</item>
-<item>
-<title>The World Cup Is Moving to Netflix in the United States</title>
-<link>https://thetomorrowpost.com/article/netflix-world-cup-rights-2030-2034</link>
-<guid isPermaLink="true">https://thetomorrowpost.com/article/netflix-world-cup-rights-2030-2034</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
-<description>Netflix has won the United States rights to the men’s football World Cup for 2030 and 2034, in a deal reported at more than $3.5 billion — with later reports putting it between $3.5 and $4 billion. Fox, which holds the 2026 tournament, confirmed it will not retain the rights. Reports say every match will stream on all Netflix plans, with no separate sports tier announced.</description>
-<content:encoded><![CDATA[<p>Put the price next to the last one. Fox paid a reported $485 million for the 2026 World Cup. Netflix is paying, on the reported figures, roughly eight times that — for two tournaments instead of one, four and eight years from now. The 2030 tournament runs across Spain, Portugal and Morocco, with one centenary match each in Argentina, Paraguay and Uruguay; Saudi Arabia hosts in 2034. Netflix has not publicly stated a final figure, and neither side has published the terms that will decide what the deal is worth in practice: how much advertising runs against live matches, and what a subscription costs in 2030.</p><p>Fox’s objection is the consumer’s question. The broadcaster said it was disappointed and warned that putting the tournament behind an exclusive paywall could limit access. For decades, the World Cup in the United States was something an antenna could receive. From 2030, on these reports, the legal route is a Netflix account. Netflix’s recent live-sports record is selective — set-piece boxing, some American football games, a large wrestling deal — not a standing sports service. It is buying the largest audience in world sport anyway, which says plainly what the tournament is now for: not a season of viewing, but a reason, twice a decade, for households that do not have the app to get it.</p>]]></content:encoded>
 </item>
 <item>
 <title>After 22 Years Watching Cosmic Explosions, NASA’s Swift Telescope Fell Back to Earth</title>
 <link>https://thetomorrowpost.com/article/nasa-swift-telescope-returns-to-earth</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/nasa-swift-telescope-returns-to-earth</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>The 3,200-pound observatory spent two decades racing to catch gamma-ray bursts, the brightest explosions in the universe. On Wednesday morning it burned up over the Indian Ocean — and no replacement is planned.</description>
 </item>
 <item>
 <title>A Sheet of Material One Atom Thick Remembers in One Direction and Switches in the Other</title>
 <link>https://thetomorrowpost.com/article/mos2-one-sheet-memory-and-transistor</link>
 <guid isPermaLink="true">https://thetomorrowpost.com/article/mos2-one-sheet-memory-and-transistor</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>Researchers pressed a sheet of molybdenum disulfide — a material one atom thick — onto a surface patterned with fine lines, so the sheet is gently strained in repeating stripes. Electricity sent across the stripes meets trapped charge and behaves like a memory, holding several distinct levels. Electricity sent along the stripes flows cleanly and behaves like a fast transistor switch. One sheet, two of the basic parts of a computer, chosen by direction.</description>
 </item>
 </channel>
